@@ -1188,5 +1188,12 @@
     "domain": "neuro",
     "level": 3,
     "source": "auto"
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "silicosis-engineered-stone-pmf",
+    "domain": "torace",
+    "level": 1,
+    "source": "auto"
   }
 ]
