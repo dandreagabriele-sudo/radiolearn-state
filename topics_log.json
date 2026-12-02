@@ -1195,5 +1195,12 @@
     "domain": "torace",
     "level": 1,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-02",
+    "tag": "xanthogranulomatous-cholecystitis",
+    "domain": "addome",
+    "level": 2,
+    "source": "auto"
   }
 ]
