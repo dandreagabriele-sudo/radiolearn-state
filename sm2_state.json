@@ -3682,7 +3682,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20260721:3": {
       "ef": 2.32,
@@ -8260,7 +8260,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20260926:2": {
       "ef": 1.56,
@@ -8456,7 +8456,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20260929:0": {
       "ef": 1.7,
@@ -9620,7 +9620,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20261019:0": {
       "ef": 1.82,
@@ -9668,7 +9668,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20261019:2": {
       "ef": 1.56,
@@ -11204,7 +11204,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-30"
+      "last_presented": "2026-12-04"
     },
     "20261117:1": {
       "ef": 2.18,
@@ -11757,6 +11757,42 @@
       "last_quality": null,
       "history": [],
       "last_presented": "2026-12-02"
+    },
+    "20261204:0": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-04",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-04"
+    },
+    "20261204:1": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-04",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-04"
+    },
+    "20261204:2": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-04",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-04"
+    },
+    "20261204:3": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-04",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-04"
     }
   },
   "history": [
@@ -11857,7 +11893,7 @@
       "review_included": false
     }
   ],
-  "last_review_inclusion_date": "2026-11-30",
+  "last_review_inclusion_date": "2026-12-04",
   "processed_update_ids": [
     868431590,
     868431643,
