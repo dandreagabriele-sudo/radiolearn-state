@@ -1202,5 +1202,12 @@
     "domain": "addome",
     "level": 2,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-04",
+    "tag": "bone-stress-injury-mri",
+    "domain": "msk",
+    "level": 3,
+    "source": "auto"
   }
 ]
