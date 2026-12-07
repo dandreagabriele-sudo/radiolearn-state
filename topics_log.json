@@ -1209,5 +1209,12 @@
     "domain": "msk",
     "level": 3,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-07",
+    "tag": "bicuspid-aortic-valve-aortopathy",
+    "domain": "cardio",
+    "level": 1,
+    "source": "auto"
   }
 ]

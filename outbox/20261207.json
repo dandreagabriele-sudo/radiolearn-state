@@ -1,0 +1,494 @@
+{
+  "pill_id": "20261207",
+  "created_at": "2026-12-07T07:46:06.708131+00:00",
+  "messages": [
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "📊 *Riepilogo settimanale RadioLearn*\n━━━━━━━━━━━━━━━━━━━━━━\n🎯 Pillole inviate: 3\n✅ Quiz risposti: 3/12 \\(25%\\)\n⭐ Qualità media: 2\\.0 / 5\n🔁 Carte dimenticate: 17\n🏆 Carte mature \\(\\>21gg\\): 5\n━━━━━━━━━━━━━━━━━━━━━━",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🫀 *RadioLearn — Pillola 20261207*\n_Livello 1 — Cardio · Valvola aortica bicuspide e aortopatia: fenotipi valvolari, fenotipi aortici, misure e soglie_\n\n*Perché parlarne*\n\nLa valvola aortica bicuspide è la cardiopatia congenita più frequente nell'adulto: circa l'1–2 % della popolazione, con prevalenza maschile di circa 3 a 1\\. È la causa più comune di stenosi aortica sotto i 70 anni e si accompagna a un'aortopatia che porta il rischio di dissezione ben sopra quello della popolazione generale\\. Al radiologo toracico arriva in due modi: come reperto incidentale su una TC con contrasto o una CMR, e come paziente in sorveglianza per un'aorta dilatata, dove misure riproducibili decidono il timing chirurgico\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Morfologia valvolare: la nomenclatura del consensus 2021*\n\nIl consensus internazionale del 2021 ha sostituito di fatto la classificazione di Sievers con tre tipi\\.\n• Bicuspide «fusa»: la forma più comune; tre seni, due cuspidi saldate lungo un rafe\\. La fusione destra\\-sinistra prevale nettamente \\(circa 70–80 %\\), segue la destra\\-non coronarica; la sinistra\\-non coronarica è rara\\.\n• Bicuspide «a due seni» \\(true bicuspid\\): due cuspidi e due seni, senza rafe, con orientamento latero\\-laterale o antero\\-posteriore\\.\n• Bicuspide a fusione parziale \\(forma fruste\\): fusione limitata alla base delle cuspidi, facile da non vedere\\.\nCon la TC sincronizzata la valvola va ricostruita en face e letta in sistole: in diastole il rafe imita una terza commissura e la chiusura sembra «a Mercedes»; in sistole l'orifizio è ellittico, «a bocca di pesce»\\. Un rafe calcifico pesa nella pianificazione della TAVI\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Diagnosi differenziale della valvola*\n\n• Tricuspide degenerativa con fusione commissurale acquisita \\(bicuspidizzazione dell'anziano\\): tre seni simmetrici, calcio sulle commissure, nessun rafe congenito\\.\n• Unicuspide: un'unica commissura, orifizio eccentrico a goccia, stenosi precoce in giovani adulti\\.\n• Quadricuspide: rara, quattro cuspidi, insufficienza più che stenosi\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Aortopatia: i fenotipi*\n\n• Fenotipo ascendente: dilatazione dell'aorta tubulare con radice relativamente risparmiata\\. È il più frequente e si associa soprattutto alla stenosi; la componente emodinamica \\(getto eccentrico\\) è prevalente\\.\n• Fenotipo della radice: seni di Valsalva dilatati con giunzione sinotubulare cancellata\\. È meno frequente, tipico di uomini giovani con insufficienza aortica, a componente più intrinseca o genetica\\. Progredisce anche dopo la sostituzione valvolare ed è il fenotipo a rischio più alto\\.\n• Fenotipo esteso: radice, ascendente e talvolta arco\\.\nDue teorie spiegano la parete fragile e coesistono: la genetica \\(alterazioni della matrice, con perdita di fibre elastiche e degenerazione della media\\) e l'emodinamica \\(shear stress anomalo\\)\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Emodinamica e 4D flow*\n\nNella fusione destra\\-sinistra il getto sistolico punta in avanti e a destra e batte sulla grande curvatura dell'aorta ascendente tubulare: flusso elicoidale, shear stress di parete aumentato e dilatazione di quella parete\\. Nella fusione destra\\-non coronarica il getto è diretto più indietro e la dilatazione può estendersi all'arco\\. La RM 4D flow misura direttamente shear stress, elicità e spostamento del flusso; è ancora uno strumento di ricerca, ma spiega perché aorte di diametro simile possano avere rischi diversi\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Come misurare*\n\n• Angio\\-TC sincronizzata con l'ECG o angio\\-RM: misura su ricostruzioni doppio\\-oblique perpendicolari all'asse del flusso \\(centerline\\), non su assiali puri, che sovrastimano\\.\n• Livelli standard: anulus, seni di Valsalva, giunzione sinotubulare, ascendente medio \\(nel punto più ampio\\), arco prossimale, istmo, discendente\\.\n• Metodo coerente nel tempo \\(da bordo interno a bordo interno in TC e RM, oppure parete esterna, ma sempre lo stesso\\) e fase cardiaca dichiarata: differenze di 2–3 mm sono spesso solo metodo\\.\n• Indicizza all'altezza e alla superficie corporea: in pazienti piccoli, spesso donne, un diametro «sotto soglia» può essere già a rischio\\.\n• Cerca sempre una coartazione, che si associa spesso alla bicuspide, e le anomalie coronariche \\(dominanza sinistra e tronco comune corto sono più frequenti\\)\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Le soglie d'intervento*\n\nLe linee guida \\(ACC/AHA 2022, ESC 2024\\) convergono, con piccole differenze, su questi valori\\.\n• Sostituzione dell'aorta ascendente intorno a 55 mm nel paziente senza fattori di rischio\\.\n• Intorno a 50 mm con fattori di rischio: fenotipo della radice, familiarità per dissezione, crescita rapida \\(almeno 3 mm all'anno\\), coartazione, ipertensione non controllata, desiderio di gravidanza, oppure in un centro esperto con basso rischio operatorio\\.\n• Intorno a 45 mm se si opera comunque la valvola\\.\nIn sorveglianza conta la velocità di crescita, quindi conta la riproducibilità della misura: i confronti si fanno sulle immagini, non sui numeri dei referti precedenti\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Nel referto*\n\nTipo di bicuspide \\(fusa con indicazione delle cuspidi saldate, a due seni o a fusione parziale\\), rafe ed eventuale rafe calcifico, calcio valvolare \\(Agatston, se richiesto\\) e planimetria dell'orifizio; diametri a tutti i livelli con metodo e fase dichiarati, fenotipo aortico, confronto diretto con l'esame precedente e velocità di crescita in mm all'anno; coartazione e anomalie coronariche\\. Raccomanda lo screening ecocardiografico dei parenti di primo grado: la bicuspide e l'aortopatia hanno un'importante componente familiare\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Take\\-home*\n\n• Valvola letta in sistole: il rafe in diastole simula la terza commissura\\.\n• La fusione destra\\-sinistra è la più comune; il getto colpisce la convessità dell'ascendente\\.\n• Il fenotipo della radice \\(uomo giovane con insufficienza aortica\\) è il più pericoloso e progredisce anche dopo la sostituzione valvolare\\.\n• Soglie: circa 55 mm, 50 mm con fattori di rischio, 45 mm se si opera la valvola\\.\n• Misure doppio\\-oblique, metodo costante, indicizzate all'altezza; sempre cercare la coartazione\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🔗 *Connessioni multidisciplinari*\n\n• Storia della medicina: già nel 1886 William Osler segnalò che le valvole aortiche bicuspidi andavano incontro più spesso a endocardite e degenerazione\\. Più di un secolo dopo la bicuspide resta un substrato privilegiato per l'endocardite\\.\n\n• Arte e fisica: Leonardo da Vinci, nei disegni anatomici sul cuore di bue \\(circa 1513\\), descrisse i vortici che si formano nei seni di Valsalva e aiutano a chiudere la valvola\\. È la stessa fluidodinamica che oggi la RM 4D flow misura nell'aortopatia\\.\n\n• Fisica: per la legge di Laplace la tensione di parete è proporzionale a pressione per raggio\\. Un'aorta più larga ha una tensione di parete maggiore e tende ad allargarsi ancora: è il circolo vizioso che spiega perché la crescita accelera oltre certi diametri\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🆕 *Novità dalla letteratura*\n\nGao et al\\. Aortic root dilation in bicuspid aortic valve disease: impact on dissection risk and evaluation of guideline\\-based surgical thresholds — a retrospective cohort study\\. International Journal of Surgery, settembre 2025; 111\\(9\\):5809–5820\\.\n[Abstract su PubMed](https://pubmed.ncbi.nlm.nih.gov/40479495/) · [DOI](https://doi.org/10.1097/JS9.0000000000002657)\n\n• Domanda: la dilatazione della radice aortica, rispetto a quella dell'ascendente, aumenta il rischio di dissezione nei pazienti con bicuspide? E quale soglia chirurgica funziona meglio?\n\n• Disegno: coorte retrospettiva di 1582 pazienti con valvola bicuspide e aorta di almeno 40 mm \\(2008–2023\\), divisi per presenza o assenza di dilatazione della radice; analisi con modelli di Cox penalizzati, pesatura IPTW e modelli di Fine–Gray, confronto delle soglie ESC 2014, ACC/AHA 2022 ed ESC 2024\\.\n\n• Risultati: in tutti i modelli la dilatazione della radice si associava a un rischio di dissezione acuta di tipo A più che doppio\\. La crescita era più rapida \\(radice circa 0,86 contro 0,77 mm all'anno\\)\\. Le spline indicavano punti di flesso a 45 mm per la radice e 50 mm per l'ascendente, e la chirurgia a 45 mm di radice si associava a una riduzione dell'88 % del rischio\\. Le soglie ESC 2024 hanno avuto la prestazione migliore\\.\n\n• Impatto: conferma che il fenotipo della radice va trattato come fenotipo ad alto rischio e va nominato nel referto\\. Ma gli eventi erano pochi \\(24 dissezioni\\) e lo studio è osservazionale e monocentrico: la soglia di 45 mm è un'ipotesi, non ancora un cambio di pratica\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🖼 *Immagini e fonti*\n\n• [Radiopaedia — Bicuspid aortic valve](https://radiopaedia.org/articles/bicuspid-aortic-valve)\n• [Radiopaedia — Caso: stenosi aortica su valvola bicuspide](https://radiopaedia.org/cases/aortic-valve-stenosis-in-a-case-of-bicuspid-aortic-valve)\n• [PMC — Testo completo dello studio di Gao et al\\. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12430729/)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": false
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q1/10 · 🔁 Ripasso — Placca ad alto rischio alla coronaro\\-TC*\n\nCoronaro\\-TC in un uomo di 58 anni con dolore toracico atipico: placca non calcifica sul tratto prossimale dell'interventricolare anteriore, stenosi del 40 %\\. Quale insieme di caratteristiche definisce la «placca ad alto rischio» \\(modificatore HRP del CAD\\-RADS\\)?\n\nA\\) Calcificazione circonferenziale densa, rimodellamento negativo e stenosi sopra il 70 %\nB\\) Placca interamente calcifica con artefatto di blooming e indice di Agatston elevato\nC\\) Placca fibrosa omogenea sopra 130 HU, senza rimodellamento\nD\\) Rimodellamento positivo, bassa attenuazione \\(sotto circa 30 HU\\), calcificazioni puntiformi e segno del napkin\\-ring\n\n||Risposta corretta: D — Le quattro caratteristiche ad alto rischio sono rimodellamento positivo \\(indice almeno 1,1\\), placca a bassa attenuazione, calcificazioni puntiformi sotto i 3 mm e napkin\\-ring\\. Bastano due di queste per aggiungere il modificatore HRP, indipendentemente dal grado di stenosi\\. La calcificazione densa e il rimodellamento negativo indicano invece una placca stabilizzata\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20260811%3A0)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20260811|0|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20260811|0|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20260811|0|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20260811|0|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20260811|0|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20260811|0|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q2/10 · 🔁 Ripasso — Emorragia intramiocardica — come la vedi*\n\nSTEMI anteriore riperfuso, CMR in terza giornata\\. Nell'area infartuata la mappa T2\\* mostra un core con valori molto bassi \\(sotto circa 20 ms\\)\\. Come lo interpreti e che cosa comporta?\n\nA\\) Emorragia intramiocardica: i prodotti di degradazione dell'emoglobina accorciano il T2\\*; indica danno da riperfusione grave e predice rimodellamento avverso, e il ferro può persistere a lungo nella cicatrice\nB\\) Edema reversibile, che predice un recupero funzionale completo\nC\\) Artefatto da suscettibilità dell'interfaccia cuore\\-polmone, senza significato clinico\nD\\) Miocardio vitale ibernato, candidato a una nuova rivascolarizzazione\n\n||Risposta corretta: A — L'emorragia intramiocardica nasce dalla rottura dei capillari danneggiati al momento della riperfusione\\. La deossiemoglobina e poi l'emosiderina sono paramagnetiche e abbassano il T2\\*: la mappa T2\\* è la sequenza più sensibile\\. È la forma più grave di danno microvascolare, si associa a infarti più estesi e a prognosi peggiore, e residui di ferro possono restare nella cicatrice per mesi\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20260902%3A2)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20260902|2|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20260902|2|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20260902|2|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20260902|2|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20260902|2|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20260902|2|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q3/10 · 🔁 Ripasso — Ostruzione microvascolare — perché è scura*\n\nCMR dopo infarto riperfuso: al centro dell'area con enhancement tardivo c'è un core scuro subendocardico\\. Qual è il meccanismo che lo rende ipointenso nelle immagini LGE?\n\nA\\) Il core contiene grasso, che viene saturato dall'inversion recovery\nB\\) I capillari del core sono ostruiti \\(no\\-reflow\\): il gadolinio non riesce a entrarvi, quindi il tessuto necrotico resta scuro anche se è il più danneggiato\nC\\) Il core è pieno di calcio, che annulla il segnale\nD\\) Il core è miocardio sano, che non trattiene gadolinio\n\n||Risposta corretta: B — Nell'infarto riperfuso il microcircolo del core è occluso da detriti, edema ed eritrociti: è il correlato del no\\-reflow angiografico\\. Il gadolinio, che raggiunge il tessuto per via capillare, non entra, e il core necrotico appare ipointenso dentro l'iperenhancement\\. Proprio perché è il danno più grave, l'ostruzione microvascolare predice rimodellamento ed eventi oltre l'estensione dell'infarto\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20260902%3A0)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20260902|0|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20260902|0|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20260902|0|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20260902|0|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20260902|0|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20260902|0|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q4/10 · 🔁 Ripasso — Fibrosi polmonare progressiva — i criteri TC*\n\nSecondo la definizione di fibrosi polmonare progressiva \\(linee guida ATS/ERS/JRS/ALAT 2022\\), quale dei seguenti cambiamenti alla TC NON è di per sé un criterio radiologico di progressione?\n\nA\\) Nuovo vetro smerigliato associato a bronchiectasie da trazione\nB\\) Nuovo honeycombing o aumento dell'honeycombing\nC\\) Aumento del vetro smerigliato puro, senza bronchiectasie da trazione né reticolazione\nD\\) Aumento di estensione o gravità delle bronchiectasie e bronchiolectasie da trazione\n\n||Risposta corretta: C — Fra i criteri radiologici di progressione ci sono l'aumento delle bronchiectasie da trazione, il vetro smerigliato nuovo con bronchiectasie da trazione, la reticolazione fine nuova o più grossolana, l'honeycombing nuovo o in aumento e la perdita di volume lobare\\. Il vetro smerigliato puro senza segni di trazione può essere infiammazione, infezione o edema e non basta a parlare di progressione fibrotica: è la trazione bronchiale a renderlo fibrotico\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20260806%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20260806|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20260806|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20260806|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20260806|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20260806|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20260806|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q5/10 · 🔁 Ripasso — NET a serotonina — lo stesso meccanismo altrove*\n\nUn NET pancreatico che produce serotonina provoca una fibrosi stromale che stenotizza il Wirsung anche quando è di pochi millimetri\\. In presenza di metastasi epatiche, lo stesso meccanismo fibrotico spiega quale reperto extrapancreatico?\n\nA\\) Pericardite costrittiva calcifica\nB\\) Stenosi mitralica reumatica con fusione commissurale\nC\\) Cardiopatia da carcinoide: lembi della tricuspide e della polmonare ispessiti, retratti e fissi, con insufficienza tricuspidale\nD\\) Cardiomiopatia ipertrofica settale asimmetrica\n\n||Risposta corretta: C — La serotonina che sfugge al metabolismo epatico \\(cioè quando ci sono metastasi epatiche\\) raggiunge le sezioni destre del cuore e induce placche fibrose sulle valvole: lembi della tricuspide e della polmonare ispessiti e retratti, con insufficienza tricuspidale\\. Il polmone inattiva la serotonina, quindi il cuore sinistro è di solito risparmiato, salvo shunt destro\\-sinistro\\. È la stessa biologia della desmoplasia mesenterica e della stenosi duttale\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261125%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261125|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261125|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261125|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261125|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261125|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261125|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q6/10 · 🔁 Ripasso — Trombo tumorale o trombo blando alla RM*\n\nRM addome con gadolinio in un paziente con massa pancreatica e vena splenica occupata da materiale endoluminale\\. Quale combinazione di reperti indica un trombo tumorale?\n\nA\\) Vena espansa, enhancement del materiale endoluminale visibile nelle immagini di sottrazione, restrizione in diffusione e continuità con la massa\nB\\) Assenza di restrizione in diffusione e vuoto di segnale in tutte le fasi\nC\\) Iperintensità spontanea in T1, nessuna variazione in sottrazione e vena di calibro normale\nD\\) Difetto di riempimento a bordi netti visibile solo in fase portale\n\n||Risposta corretta: A — Il trombo tumorale è tessuto vivo e vascolarizzato: capta il contrasto \\(le immagini di sottrazione lo dimostrano anche quando il T1 di base è alto\\), spesso restringe in diffusione come la massa, espande la vena ed è in continuità con il tumore\\. Il trombo blando non capta, non espande la vena e nella fase subacuta è spesso iperintenso in T1 per la metaemoglobina, segnale che scompare in sottrazione\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261125%3A3)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261125|3|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261125|3|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261125|3|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261125|3|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261125|3|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261125|3|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q7/10 · 🆕 Nuova — Bicuspide o tricuspide? Guarda la sistole*\n\nAngio\\-TC cardiaca sincronizzata con l'ECG in un uomo di 45 anni con soffio eiettivo\\. In diastole la valvola aortica sembra avere tre commissure e una chiusura «a Mercedes»\\. Come confermi o escludi una valvola bicuspide?\n\nA\\) Basta la diastole: tre linee di chiusura escludono la bicuspide\nB\\) Cerchi le calcificazioni: una valvola calcifica è sempre tricuspide\nC\\) Misuri il diametro dell'anulus: sopra 25 mm la valvola è bicuspide\nD\\) Ricostruisci in sistole sul piano della valvola: un orifizio ovale «a bocca di pesce» con due soli lembi funzionali indica una bicuspide, perché in diastole il rafe imita la terza commissura\n\n||Risposta corretta: D — Nella bicuspide fusa il rafe, cioè la cresta lungo cui due cuspidi sono saldate, in diastole può sembrare una terza commissura\\. In sistole però la parte fusa non si apre e l'orifizio diventa ellittico, «a bocca di pesce», con due soli lembi funzionali\\. Per questo la morfologia si valuta sempre in sistole, sul piano en face della valvola\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261207%3A0)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261207|0|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261207|0|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261207|0|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261207|0|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261207|0|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261207|0|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q8/10 · 🆕 Nuova — Il fenotipo della radice*\n\nUomo di 28 anni con valvola bicuspide e insufficienza aortica moderata\\. La TC mostra seni di Valsalva di 47 mm con giunzione sinotubulare cancellata, mentre l'aorta tubulare è di 38 mm\\. Come inquadri questa aortopatia?\n\nA\\) Fenotipo ascendente, il più frequente e a basso rischio\nB\\) Fenotipo della radice: meno frequente, tipico di uomini giovani con insufficienza aortica, a componente più genetica e a rischio più alto; le linee guida abbassano la soglia d'intervento a circa 50 mm\nC\\) Dilatazione post\\-stenotica, che regredisce dopo la sostituzione valvolare\nD\\) Variante normale nei soggetti giovani e alti\n\n||Risposta corretta: B — Il fenotipo ascendente \\(dilatazione dell'aorta tubulare, guidata soprattutto dal getto eccentrico\\) è il più comune\\. Il fenotipo della radice, con seni dilatati e giunzione sinotubulare cancellata, riguarda più spesso uomini giovani con insufficienza aortica, sembra più legato a un difetto intrinseco della parete, progredisce anche dopo la sostituzione valvolare e comporta un rischio di dissezione più alto: per questo la soglia chirurgica è più bassa\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261207%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261207|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261207|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261207|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261207|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261207|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261207|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q9/10 · 🆕 Nuova — Il getto eccentrico e la parete che si dilata*\n\nValvola bicuspide con fusione delle cuspidi coronariche destra e sinistra \\(il tipo più comune\\)\\. Alla RM 4D flow, dove ti aspetti lo shear stress di parete più alto e la dilatazione più probabile?\n\nA\\) Solo a livello dell'istmo, come nella coartazione\nB\\) Sulla parete anteriore destra dell'aorta ascendente tubulare, cioè sulla convessità colpita dal getto eccentrico\nC\\) Uniformemente su tutta la circonferenza della radice\nD\\) Sulla parete posteriore dell'aorta discendente toracica\n\n||Risposta corretta: B — Nella fusione destra\\-sinistra il getto sistolico è diretto in avanti e a destra e colpisce la grande curvatura dell'aorta ascendente tubulare, dove il flusso è elicoidale e lo shear stress di parete aumenta\\. È lì che si sviluppa il fenotipo ascendente\\. Nella fusione destra\\-non coronarica il getto punta più indietro e la dilatazione può estendersi all'arco\\. È la base della teoria emodinamica dell'aortopatia\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261207%3A2)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261207|2|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261207|2|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261207|2|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261207|2|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261207|2|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261207|2|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q10/10 · 🆕 Nuova — Novità: la radice e il rischio di dissezione*\n\nLo studio retrospettivo di Gao et al\\. \\(Int J Surg 2025\\) su 1582 pazienti con valvola bicuspide e aorta di almeno 40 mm che cosa ha mostrato?\n\nA\\) Rischio di dissezione ridotto nei pazienti con dilatazione della radice, grazie al controllo più stretto\nB\\) Le soglie ESC 2014 si sono dimostrate le più accurate, senza bisogno di revisione\nC\\) Nessuna differenza di rischio tra dilatazione della radice e dell'aorta ascendente\nD\\) La dilatazione della radice era associata a un rischio di dissezione di tipo A più che doppio, con un punto di flesso intorno a 45 mm per la radice e 50 mm per l'ascendente; fra le soglie chirurgiche confrontate, quelle ESC 2024 hanno funzionato meglio\n\n||Risposta corretta: D — Nei modelli corretti la dilatazione della radice raddoppiava abbondantemente il rischio di dissezione acuta di tipo A, e la crescita era più rapida\\. L'analisi con spline indicava punti di flesso a 45 mm per la radice e 50 mm per l'ascendente\\. Gli eventi però erano pochi \\(24 in totale\\) e lo studio è osservazionale, quindi le soglie sono un'indicazione da confermare\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261207%3A3)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261207|3|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261207|3|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261207|3|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261207|3|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261207|3|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261207|3|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🛠 *Rapporto operativo*\n\n• Callback inbox: 0 · Risposte Form nuove: 9 · Richieste archiviazione: 0\n• Form: 20260926:1→q5, 20260721:2→q5, 20260928:3→q4, 20261019:1→q4, 20261016:3→q5, 20261117:0→q0, 20261204:0→q1, 20261204:1→q5, 20261204:3→q0\n• Archiviate: nessuna\n• Carte resettate \\(dimenticate, grace 5 gg\\): 8 — 20261130:0, 20261130:1, 20261130:2, 20261130:3, 20261202:0, 20261202:1, 20261202:2, 20261202:3\n• Pillola: 20261207 — bicuspid\\-aortic\\-valve\\-aortopathy \\(cardio, L1, auto\\)\n• Ripasso: sì — 20260811:0, 20260902:2, 20260902:0, 20260806:1, 20261125:1, 20261125:3\n• Novità: Gao et al\\., Int J Surg 2025 \\(dilatazione della radice e rischio di dissezione nella bicuspide\\)\n• Inbox cancellati: 0\n• Paper: nessun PDF nuovo in RadioLearn\\-Papers\n• Backup lunedì: sì\n• Lettere corrette: DABCCADBBD\n• Rotazione 7 gg \\(prima di oggi\\): \\{'torace': 1, 'addome': 1, 'msk': 1\\}\n• Warning: nessuno",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    }
+  ]
+}
