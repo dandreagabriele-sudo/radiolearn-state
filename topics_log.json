@@ -1223,5 +1223,12 @@
     "domain": "addome",
     "level": 2,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-11",
+    "tag": "placenta-accreta-spectrum-mri",
+    "domain": "altro",
+    "level": 3,
+    "source": "auto"
   }
 ]
