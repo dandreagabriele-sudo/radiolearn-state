@@ -1230,5 +1230,12 @@
     "domain": "altro",
     "level": 3,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-14",
+    "tag": "progressive-pulmonary-fibrosis",
+    "domain": "torace",
+    "level": 1,
+    "source": "auto"
   }
 ]
