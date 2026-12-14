@@ -4659,11 +4659,11 @@
       "last_presented": "2026-08-07"
     },
     "20260806:1": {
-      "ef": 2.7,
-      "interval": 16,
-      "repetitions": 3,
-      "next_review": "2026-11-26",
-      "last_quality": 5,
+      "ef": 2.56,
+      "interval": 43,
+      "repetitions": 4,
+      "next_review": "2027-01-26",
+      "last_quality": 3,
       "history": [
         {
           "date": "2026-08-07",
@@ -4685,9 +4685,16 @@
           "ef_after": 2.7,
           "interval_after": 16,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 3,
+          "ef_after": 2.56,
+          "interval_after": 43,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-11"
     },
     "20260806:2": {
       "ef": 1.56,
@@ -4935,11 +4942,11 @@
       "last_presented": "2026-08-11"
     },
     "20260811:0": {
-      "ef": 2.46,
-      "interval": 15,
-      "repetitions": 3,
-      "next_review": "2026-11-21",
-      "last_quality": 4,
+      "ef": 2.56,
+      "interval": 37,
+      "repetitions": 4,
+      "next_review": "2027-01-20",
+      "last_quality": 5,
       "history": [
         {
           "date": "2026-08-12",
@@ -4961,9 +4968,16 @@
           "ef_after": 2.46,
           "interval_after": 15,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 5,
+          "ef_after": 2.56,
+          "interval_after": 37,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-11"
     },
     "20260811:1": {
       "ef": 2.18,
@@ -6431,10 +6445,10 @@
     },
     "20260902:0": {
       "ef": 2.56,
-      "interval": 15,
-      "repetitions": 3,
-      "next_review": "2026-11-25",
-      "last_quality": 5,
+      "interval": 38,
+      "repetitions": 4,
+      "next_review": "2027-01-21",
+      "last_quality": 4,
       "history": [
         {
           "date": "2026-09-03",
@@ -6456,9 +6470,16 @@
           "ef_after": 2.56,
           "interval_after": 15,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 4,
+          "ef_after": 2.56,
+          "interval_after": 38,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-11"
     },
     "20260902:1": {
       "ef": 1.56,
@@ -6486,11 +6507,11 @@
       "penalised_for": "2026-10-01"
     },
     "20260902:2": {
-      "ef": 2.36,
-      "interval": 14,
-      "repetitions": 3,
-      "next_review": "2026-11-24",
-      "last_quality": 4,
+      "ef": 2.46,
+      "interval": 33,
+      "repetitions": 4,
+      "next_review": "2027-01-16",
+      "last_quality": 5,
       "history": [
         {
           "date": "2026-09-03",
@@ -6512,9 +6533,16 @@
           "ef_after": 2.36,
           "interval_after": 14,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 5,
+          "ef_after": 2.46,
+          "interval_after": 33,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-11"
     },
     "20260902:3": {
       "ef": 1.96,
@@ -10205,7 +10233,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-23"
+      "last_presented": "2026-12-14"
     },
     "20261027:2": {
       "ef": 2.6,
@@ -10229,7 +10257,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-23"
+      "last_presented": "2026-12-14"
     },
     "20261027:3": {
       "ef": 2.04,
@@ -10751,7 +10779,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-23"
+      "last_presented": "2026-12-14"
     },
     "20261105:3": {
       "ef": 2.36,
@@ -10775,7 +10803,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-27"
+      "last_presented": "2026-12-14"
     },
     "20261106:0": {
       "ef": 2.6,
@@ -10799,7 +10827,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-27"
+      "last_presented": "2026-12-14"
     },
     "20261106:1": {
       "ef": 2.46,
@@ -10823,7 +10851,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-11-27"
+      "last_presented": "2026-12-14"
     },
     "20261106:2": {
       "ef": 1.7,
@@ -11588,11 +11616,11 @@
       "penalised_for": "2026-11-23"
     },
     "20261125:0": {
-      "ef": 2.6,
+      "ef": 1.8,
       "interval": 1,
-      "repetitions": 1,
-      "next_review": "2026-11-28",
-      "last_quality": 5,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
       "history": [
         {
           "date": "2026-11-27",
@@ -11600,16 +11628,23 @@
           "ef_after": 2.6,
           "interval_after": 1,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.8,
+          "interval_after": 1,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-11-25"
+      "last_presented": "2026-12-11"
     },
     "20261125:1": {
-      "ef": 2.5,
-      "interval": 1,
-      "repetitions": 1,
-      "next_review": "2026-11-28",
-      "last_quality": 4,
+      "ef": 2.36,
+      "interval": 6,
+      "repetitions": 2,
+      "next_review": "2026-12-20",
+      "last_quality": 3,
       "history": [
         {
           "date": "2026-11-27",
@@ -11617,9 +11652,16 @@
           "ef_after": 2.5,
           "interval_after": 1,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 3,
+          "ef_after": 2.36,
+          "interval_after": 6,
+          "source": "user"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-11"
     },
     "20261125:2": {
       "ef": 1.7,
@@ -11640,11 +11682,11 @@
       "penalised_for": "2026-11-25"
     },
     "20261125:3": {
-      "ef": 2.5,
+      "ef": 1.7,
       "interval": 1,
-      "repetitions": 1,
-      "next_review": "2026-11-28",
-      "last_quality": 4,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
       "history": [
         {
           "date": "2026-11-27",
@@ -11652,9 +11694,17 @@
           "ef_after": 2.5,
           "interval_after": 1,
           "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
         }
       ],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-07",
+      "penalised_for": "2026-12-07"
     },
     "20261127:0": {
       "ef": 1.7,
@@ -11907,13 +11957,22 @@
       "last_presented": "2026-12-04"
     },
     "20261204:2": {
-      "ef": 2.5,
-      "interval": 0,
+      "ef": 1.7,
+      "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-04",
-      "last_quality": null,
-      "history": [],
-      "last_presented": "2026-12-04"
+      "next_review": "2026-12-10",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-09",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-04",
+      "penalised_for": "2026-12-04"
     },
     "20261204:3": {
       "ef": 1.7,
@@ -11933,40 +11992,259 @@
       "last_presented": "2026-12-04"
     },
     "20261207:0": {
-      "ef": 2.5,
-      "interval": 0,
+      "ef": 1.7,
+      "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-07",
-      "last_quality": null,
-      "history": [],
-      "last_presented": "2026-12-07"
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-07",
+      "penalised_for": "2026-12-07"
     },
     "20261207:1": {
-      "ef": 2.5,
-      "interval": 0,
+      "ef": 1.7,
+      "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-07",
-      "last_quality": null,
-      "history": [],
-      "last_presented": "2026-12-07"
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-07",
+      "penalised_for": "2026-12-07"
     },
     "20261207:2": {
-      "ef": 2.5,
-      "interval": 0,
+      "ef": 1.7,
+      "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-07",
-      "last_quality": null,
-      "history": [],
-      "last_presented": "2026-12-07"
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-07",
+      "penalised_for": "2026-12-07"
     },
     "20261207:3": {
+      "ef": 1.7,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-07",
+      "penalised_for": "2026-12-07"
+    },
+    "20261209:0": {
+      "ef": 1.7,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-09",
+      "penalised_for": "2026-12-09"
+    },
+    "20261209:1": {
+      "ef": 1.7,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-09",
+      "penalised_for": "2026-12-09"
+    },
+    "20261209:2": {
+      "ef": 1.7,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-09",
+      "penalised_for": "2026-12-09"
+    },
+    "20261209:3": {
+      "ef": 1.7,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 0,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 0,
+          "ef_after": 1.7,
+          "interval_after": 1,
+          "source": "reset"
+        }
+      ],
+      "last_presented": "2026-12-09",
+      "penalised_for": "2026-12-09"
+    },
+    "20261211:0": {
+      "ef": 2.36,
+      "interval": 1,
+      "repetitions": 1,
+      "next_review": "2026-12-15",
+      "last_quality": 3,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 3,
+          "ef_after": 2.36,
+          "interval_after": 1,
+          "source": "user"
+        }
+      ],
+      "last_presented": "2026-12-11"
+    },
+    "20261211:1": {
+      "ef": 1.64,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 1,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 2,
+          "ef_after": 2.18,
+          "interval_after": 1,
+          "source": "user"
+        },
+        {
+          "date": "2026-12-14",
+          "quality": 1,
+          "ef_after": 1.64,
+          "interval_after": 1,
+          "source": "user"
+        }
+      ],
+      "last_presented": "2026-12-11"
+    },
+    "20261211:2": {
+      "ef": 2.36,
+      "interval": 1,
+      "repetitions": 1,
+      "next_review": "2026-12-15",
+      "last_quality": 3,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 3,
+          "ef_after": 2.36,
+          "interval_after": 1,
+          "source": "user"
+        }
+      ],
+      "last_presented": "2026-12-11"
+    },
+    "20261211:3": {
+      "ef": 2.18,
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-15",
+      "last_quality": 2,
+      "history": [
+        {
+          "date": "2026-12-14",
+          "quality": 2,
+          "ef_after": 2.18,
+          "interval_after": 1,
+          "source": "user"
+        }
+      ],
+      "last_presented": "2026-12-11"
+    },
+    "20261214:0": {
       "ef": 2.5,
       "interval": 0,
       "repetitions": 0,
-      "next_review": "2026-12-07",
+      "next_review": "2026-12-14",
       "last_quality": null,
       "history": [],
-      "last_presented": "2026-12-07"
+      "last_presented": "2026-12-14"
+    },
+    "20261214:1": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-14",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-14"
+    },
+    "20261214:2": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-14",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-14"
+    },
+    "20261214:3": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-14",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-14"
     }
   },
   "history": [
@@ -12067,7 +12345,7 @@
       "review_included": false
     }
   ],
-  "last_review_inclusion_date": "2026-12-07",
+  "last_review_inclusion_date": "2026-12-14",
   "processed_update_ids": [
     868431590,
     868431643,
