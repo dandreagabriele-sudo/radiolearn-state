@@ -1237,5 +1237,12 @@
     "domain": "torace",
     "level": 1,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-16",
+    "tag": "atlanta-pancreatic-collections-mri",
+    "domain": "addome",
+    "level": 2,
+    "source": "auto"
   }
 ]
