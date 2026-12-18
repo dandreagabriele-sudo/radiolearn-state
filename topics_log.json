@@ -1244,5 +1244,12 @@
     "domain": "addome",
     "level": 2,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-18",
+    "tag": "vestibular-schwannoma-mri",
+    "domain": "neuro",
+    "level": 3,
+    "source": "auto"
   }
 ]
