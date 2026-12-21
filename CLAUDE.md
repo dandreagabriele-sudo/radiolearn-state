@@ -31,7 +31,9 @@ Sab–Dom 10:00).
 3. **Ripasso (FASE 6a)**: la regola resta `days_since_last_review >= 3`,
    `k=6`. Col calendario lun/mer/ven questo dà il ripasso il **lunedì** e il
    **venerdì** (mercoledì è a 2 giorni da lunedì). Pillole del lunedì e del
-   venerdì: 6 ripassi + 3–4 nuove. Mercoledì: solo 3–4 nuove.
+   venerdì: 6 ripassi + 3–4 nuove. Mercoledì: **pillola di recupero** (vedi
+   la sezione dedicata sotto, dal 2026-12-21), oppure 3–4 nuove se il pool è
+   vuoto.
    Carico settimanale: circa 22–24 domande, contro le circa 40–46 di prima.
 4. **Riepilogo settimanale (FASE 5, lunedì)**: la coorte usa
    `cutoff = today - 7 giorni` (non più `- 6`), così comprende le 3 pillole
@@ -49,6 +51,70 @@ Sab–Dom 10:00).
    (Europe/Berlin; il turno del weekend è stato tolto). Le esecuzioni di
    **martedì e giovedì sono previste** e si chiudono con la guardia del
    punto 1: non sono un guasto, e non vanno «recuperate» con una pillola.
+
+## Pillola di recupero del mercoledì (CRITICAL, OVERRIDE dal 2026-12-21)
+
+**Decisione dell'utente (2026-12-21):** fatica a stare dietro al ritmo, e
+chiede di riproporre periodicamente le **pillole vecchie a cui non ha mai
+risposto** (non l'ultima). Dati di quel giorno: le pillole sono risposte
+«tutto o niente» (4/4 oppure 0/4); dal 23/11 risposte 4 pillole su 13; nel
+mazzo 111 pillole con almeno 21 giorni e nessuna risposta. Il carico
+settimanale non deve aumentare, quindi la pillola di recupero **sostituisce**
+la pillola nuova del mercoledì, che era già quella senza ripassi.
+
+1. **Quando.** Ogni **mercoledì**, se
+   `replay = select_replay_pill(state, ledger, prefer_levels, as_of=today_iso)`
+   non è `None`. Pool vuoto → mercoledì normale con topic nuovo.
+2. **Quale pillola.** `unanswered_pills` considera le pillole con almeno
+   **21 giorni**, con almeno una carta non archiviata, **nessuna** risposta
+   `source="user"` su nessuna carta e mai riproposte. L'ordine è FIFO, dalla
+   più vecchia. `prefer_levels` è l'insieme dei livelli (1/2/3) **assenti**
+   da `domain_counts(ledger, days=7)` (cioè dalla pillola del lunedì): così la
+   rotazione settimanale resta una pillola per livello. Se nessuna pillola del
+   pool ha quel livello, si prende comunque la più vecchia.
+3. **Cosa si invia.** Leggi `pills_log/<data originale>.md` e rimanda la
+   pillola **com'era**: concetto, connessioni, novità originale (se c'era),
+   immagini e **tutte le sue domande con i `card_id` originali** (bottoni
+   `quiz_keyboard(orig_pill, qidx)` e link del Form col `card_id` originale).
+   Primo messaggio: «♻️ *Pillola di recupero* — dal <data originale>,
+   non ancora risposta». Non serve una nuova ricerca di novità: la regola
+   «novità obbligatoria» vale per le pillole nuove. Se il log originale è
+   troppo lungo puoi accorciare il concetto, ma non togliere domande.
+   - I formati dei log vecchi variano (prima di fine settembre le domande non
+     hanno la riga `card_id:`; l'ordine delle domande nel log è `qidx` 0, 1,
+     2…). In caso di dubbio controlla quali `<pill>:<n>` esistono in
+     `state["cards"]`.
+   - Le domande vanno ripassate da `shuffle_quiz(items, today_pill_id)`: le
+     pillole precedenti al 2026-09-28 avevano la risposta giusta quasi sempre
+     in B. Se un razionale cita una lettera («B è sbagliata perché…»),
+     riscrivi quella frase nominando il concetto.
+   - Le carte archiviate della pillola non si rimandano.
+4. **Bookkeeping.**
+   - `mark_presented(state, replay_card_ids)`: le carte ripartono col periodo
+     di grazia di 5 giorni; se restano senza risposta prendono un solo reset,
+     come sempre.
+   - `mark_replayed(state, replay, today_iso)`: ogni pillola si ripropone
+     **una sola volta** (`state["replayed_pills"]`).
+   - **Nessuna carta nuova** e **nessuna voce in `topics_log.json`**: il
+     topic è già nel ledger alla data originale. `domain_counts` del venerdì
+     non vede quindi il livello della pillola di recupero: al venerdì scegli
+     il livello mancante tenendo conto anche della pillola riproposta
+     mercoledì (leggila da `state["replayed_pills"]` e dal ledger).
+   - Il log del giorno `pills_log/<oggi>.md` ha
+     `**Topic:** ♻️ Recupero della pillola <orig>: <topic originale>` e
+     `<!-- meta: replay=<orig>; tag=<tag originale>; source=replay -->`, e
+     riporta le domande nell'ordine dopo lo shuffle. Il ledger non lo legge
+     (nessun nuovo tag).
+   - Rapporto FASE 10: «Recupero: pillola <orig> (<tag>, L<n>) — pool
+     rimanente <N>».
+   - Messaggio di commit/PR: `RadioLearn pill <oggi>: replay <orig>`.
+5. **Riepilogo del lunedì.** Le carte riproposte hanno il prefisso della data
+   originale, quindi **non** entrano nella coorte FASE 5. Nel riepilogo
+   scrivi «🎯 Pillole inviate: 2 + 1 recupero» e aggiungi la riga
+   «♻️ Recupero: <risposte>/<carte> della pillola <orig>».
+6. **Quando il pool si svuota** (o l'utente torna a rispondere con
+   regolarità) il mercoledì torna una pillola nuova. Per sospendere il
+   recupero, l'utente lo chiede in chat.
 
 ## Novità dalla letteratura (OBBLIGATORIA, dal 2026-11-21)
 
@@ -293,6 +359,10 @@ GitHub + SM-2 API documented at the top of the file:
 - `build_delivery(out_dir, upserts, deletes=None)` — write the FASE-9 artifacts
   + `manifest.txt` for `.github/scripts/deliver_pr.sh`. This is the routine's
   final step (see "Write path on Claude Code on the web").
+- `unanswered_pills(state, min_age_days=21, as_of=None)` /
+  `select_replay_pill(state, ledger, prefer_levels, min_age_days=21, as_of=None)` /
+  `mark_replayed(state, pill_id, day)` — pillola di recupero del mercoledì
+  (vedi la sezione dedicata).
 - `mark_presented(state, card_ids, day=None)` /
   `cards_unanswered_after_presentation(state, grace_days=3)` /
   `apply_forgotten_reset(state, card_ids)` / `card_last_presented(state, cid)`
