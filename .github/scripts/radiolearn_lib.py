@@ -402,6 +402,61 @@ def select_review_candidates(state: dict, k: int = 3,
     return (active + backlog)[:max(0, int(k))]
 
 
+def unanswered_pills(state: dict, min_age_days: int = 21,
+                     as_of: Optional[str] = None) -> list:
+    """Pill ids (YYYYMMDD) whose cards never got a genuine user answer.
+
+    A pill qualifies when it is at least `min_age_days` old, has at least one
+    non-archived card, no card of it has a `source="user"` history row, and it
+    has not been replayed yet (`state["replayed_pills"]`). Oldest first.
+    """
+    day = date.fromisoformat(as_of) if as_of else date.today()
+    limit = (day - timedelta(days=int(min_age_days))).strftime("%Y%m%d")
+    replayed = state.get("replayed_pills", {})
+    by_pill: dict = {}
+    for cid, c in state["cards"].items():
+        p = cid[:8]
+        if p.isdigit() and ":" in cid:
+            by_pill.setdefault(p, []).append(c)
+    out = []
+    for p, cards in by_pill.items():
+        if p > limit or p in replayed:
+            continue
+        if all(c.get("archived") for c in cards):
+            continue
+        if any(h.get("source", "user") == "user"
+               for c in cards for h in c.get("history", [])):
+            continue
+        out.append(p)
+    return sorted(out)
+
+
+def select_replay_pill(state: dict, ledger: Optional[list] = None,
+                       prefer_levels=None, min_age_days: int = 21,
+                       as_of: Optional[str] = None) -> Optional[str]:
+    """Pick the old unanswered pill to re-send on a «pillola di recupero» day.
+
+    FIFO (oldest first). With `ledger` and `prefer_levels` (e.g. {2, 3}), the
+    oldest pill whose ledger level is in `prefer_levels` wins; if none matches,
+    fall back to the oldest overall. Returns None when the pool is empty.
+    """
+    pool = unanswered_pills(state, min_age_days, as_of)
+    if not pool:
+        return None
+    if ledger and prefer_levels:
+        lv = {e["date"].replace("-", ""): e.get("level") for e in ledger}
+        for p in pool:
+            if lv.get(p) in set(prefer_levels):
+                return p
+    return pool[0]
+
+
+def mark_replayed(state: dict, pill_id: str, day: Optional[str] = None) -> dict:
+    """Record that `pill_id` was re-sent as a recovery pill (one replay each)."""
+    state.setdefault("replayed_pills", {})[pill_id] = day or date.today().isoformat()
+    return state
+
+
 def select_review_candidate(state: dict) -> Optional[str]:
     """Pick stalest due card. Kept for backward compatibility.
 
