@@ -1251,5 +1251,12 @@
     "domain": "neuro",
     "level": 3,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-21",
+    "tag": "cystic-airspace-lung-cancer",
+    "domain": "torace",
+    "level": 1,
+    "source": "auto"
   }
 ]
