@@ -1,0 +1,466 @@
+{
+  "pill_id": "20261221",
+  "created_at": "2026-12-21T07:44:16+00:00",
+  "messages": [
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "📊 *Riepilogo settimanale RadioLearn*\n━━━━━━━━━━━━━━━━━━━━━━\n🎯 Pillole inviate: 3\n✅ Quiz risposti: 0/12 \\(0%\\)\n⭐ Qualità media: 0\\.0 / 5\n🔁 Carte dimenticate: 17\n🏆 Carte mature \\(\\>21gg\\): 9\n━━━━━━━━━━━━━━━━━━━━━━",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🩻 *RadioLearn — 21/12/2026*\n*Concetto del giorno*\n_Carcinoma polmonare associato a spazi aerei cistici \\(LCCA\\): morfologia, evoluzione e cisti atipiche di Lung\\-RADS 2022 — Torace, Livello 1_\n\n*Definizione e perché conta*\nIl carcinoma polmonare associato a spazi aerei cistici \\(in inglese lung cancer associated with cystic airspaces, LCCA\\) è un tumore che si presenta, in tutto o in parte, come una cisti piena d'aria con una componente solida o a vetro smerigliato nella parete\\. Non è una cavitazione: la cavità da necrosi nasce dentro una massa solida e ha pareti spesse e irregolari fin dall'inizio, mentre qui lo spazio aereo precede o accompagna una componente tumorale spesso sottile\\. Rappresenta circa il 5–6 % dei carcinomi nelle casistiche di screening\\. L'istotipo più frequente è l'adenocarcinoma, spesso con crescita lepidica lungo la parete\\. Conta perché è il tipico carcinoma «perso»: nelle revisioni retrospettive molti erano già visibili anni prima come cisti apparentemente banali\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Meccanismi proposti*\n\\- crescita lepidica del tumore lungo le pareti di uno spazio aereo preesistente \\(bolla, enfisema parasettale, cisti\\);\n\\- meccanismo a valvola \\(check\\-valve\\): il tumore restringe un bronchiolo, l'aria entra in inspirio ma esce male, e lo spazio distale si dilata;\n\\- distruzione e rimodellamento della parete alveolare a opera del tumore \\(cisti «tumorali»\\)\\.\nIn molti casi la cisti si allarga prima e poi, quando la componente solida cresce, si riduce fino a riempirsi: l'aspetto cambia nel tempo, ed è questo cambiamento a fare la diagnosi\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Classificazione morfologica \\(Fintelmann\\)*\n\\- Tipo I: nodulo esofitico, che sporge all'esterno della parete della cisti;\n\\- Tipo II: nodulo endofitico, che sporge nel lume;\n\\- Tipo III: ispessimento circonferenziale della parete;\n\\- Tipo IV: cisti multiloculata con tessuto solido o vetro smerigliato tra i setti\\.\nNell'evoluzione si passa spesso da una cisti a parete sottile a un ispessimento della parete, poi a un nodulo murale che cresce: confrontare con l'esame più vecchio disponibile è il gesto chiave, come nella fibrosi progressiva della pillola precedente\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Lung\\-RADS 2022 — le cisti atipiche*\nLung\\-RADS 2022 ha inserito per la prima volta le cisti:\n\\- cisti a parete sottile e uniloculare: reperto benigno;\n\\- cisti a parete spessa oppure multiloculata: 4A;\n\\- componente cistica in crescita di una cisti a parete spessa: 3;\n\\- parete che si ispessisce o diventa nodulare, cisti multiloculata che cresce, nuova opacità \\(nodulo, vetro smerigliato, consolidazione\\) o nuova loculazione: 4B\\.\nLa cisti si misura come diametro medio; la componente solida della parete va descritta a parte\\. In pratica, nel referto: sede, diametro della cisti, spessore massimo della parete, presenza e misura di una componente solida o a vetro smerigliato, numero di loculi, confronto con gli esami precedenti\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Diagnosi differenziale e trappole*\n\\- bolla infetta o con liquido: parete spessa transitoria, livello idroaereo, clinica di infezione; ricontrollo dopo la terapia;\n\\- cisti delle malattie cistiche diffuse \\(LAM, istiocitosi a cellule di Langerhans, Birt\\-Hogg\\-Dubé, LIP\\): multiple, bilaterali, parete sottile e regolare;\n\\- cavitazione di carcinoma squamoso, infezioni \\(TB, micobatteri non tubercolari, aspergillosi semi\\-invasiva\\), granulomatosi con poliangioite;\n\\- bronchiectasie cistiche e pneumatoceli\\.\nTrappola principale: chiamare «bolla stabile» una cisti senza misurare la parete e senza confrontarla con esami di 2–3 anni prima\\. La PET è spesso falsamente negativa, perché la componente solida è piccola e il tumore è di basso grado metabolico: non rassicura\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🔗 *Connessioni multidisciplinari*\n\n*Fisica — la valvola unidirezionale*\nUna valvola unidirezionale lascia passare un fluido in un verso solo\\. Nel polmone il bronchiolo ristretto dal tumore si comporta così: in inspirio il bronchiolo si allarga e l'aria entra, in espirio si restringe e l'aria resta intrappolata\\. Lo spazio a valle si gonfia a ogni ciclo respiratorio\\. Lo stesso principio, alla scala di un lobo, spiega l'iperinsufflazione distale a un corpo estraneo nel bambino\\.\n\n*Letteratura — la teoria dell'iceberg*\nHemingway, in «Morte nel pomeriggio» \\(1932\\), scrive che la dignità del movimento di un iceberg dipende dal fatto che solo un ottavo sta sopra l'acqua\\. Nel LCCA lo spazio aereo è la parte che si vede, grande e innocua; il tumore è la parte sommersa, sottile, nella parete\\. Per vederlo bisogna guardare la parete, non la cisti\\.",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🆕 *Novità dalla letteratura*\n\n_Mascalchi M et al\\. Low\\-Dose CT Lung\\-RADS 2022 for the Management of Screening\\- and Non\\-Screening\\-detected Lung Cancer Associated with Cystic Airspaces\\. Radiology 2026 \\(novembre\\);321\\(2\\):e253678\\._\n\nDomanda: con Lung\\-RADS 2022, che ha introdotto le cisti atipiche, i carcinomi associati a spazi aerei cistici sarebbero stati diagnosticati prima? Disegno: analisi secondaria retrospettiva di 1258 partecipanti con carcinoma polmonare da tre trial di screening con LDCT \\(NLST, ITALUNG, LUSI\\), con simulazione retrospettiva della gestione Lung\\-RADS 2022\\. Risultati: i carcinomi con spazi aerei cistici erano il 6,1 % di quelli diagnosticati allo screening e il 5,4 % di quelli diagnosticati fuori dallo screening; Lung\\-RADS 2022 avrebbe anticipato la diagnosi in 55 casi su 73 \\(75 %\\); la sopravvivenza specifica a 5 anni era simile a quella dei carcinomi non cistici \\(circa 51 % contro 53 %\\)\\. Impatto: conferma che le cisti a parete spessa o multiloculate non vanno chiamate bolle e archiviate, e che questi tumori non sono indolenti; dà un fondamento empirico alla categoria delle cisti atipiche\\.\n\n[PubMed](https://pubmed.ncbi.nlm.nih.gov/43007081/) · [DOI](https://doi.org/10.1148/radiol.253678)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🖼 *Immagini e fonti*\n\n• [Radiopaedia — Lung cancer associated with cystic airspaces \\(articolo\\)](https://radiopaedia.org/articles/lung-cancer-associated-with-cystic-airspaces?lang=us)\n• [Radiopaedia — Lung\\-RADS \\(articolo, con le categorie delle cisti\\)](https://radiopaedia.org/articles/lung-imaging-reporting-and-data-system-lung-rads)\n• [Review open access \\(PMC\\) — Lung Cancers Associated with Cystic Airspaces, con iconografia](https://pmc.ncbi.nlm.nih.gov/articles/PMC11764308/)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": false
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q1/10 · 🔁 Ripasso — Cine\\-RM — contrazione peristaltica o stenosi*\n\nRM\\-enterografia nel Crohn\\. Nella sequenza cine \\(bSSFP ripetuta nel tempo\\) un tratto ileale appare ristretto in alcuni fotogrammi e normalmente disteso in altri, nell'arco di pochi secondi; nessuna dilatazione a monte\\. Come lo interpreti?\n\nA\\) Contrazione peristaltica transitoria: non è una stenosi, perché il restringimento non è fisso e manca la dilatazione a monte\nB\\) Stenosi fibrotica: il restringimento basta alla diagnosi\nC\\) Invaginazione cronica da tumore, da trattare chirurgicamente\nD\\) Artefatto da gadolinio, da ripetere dopo 24 ore\n\n||Risposta corretta: A — La stenosi è un restringimento fisso e persistente in tutte le sequenze, di solito con dilatazione a monte oltre 3 cm\\. Un restringimento che compare e scompare nel cine è peristalsi\\. Il cine serve proprio a questo, insieme allo spasmolitico che riduce la peristalsi nelle sequenze statiche\\. In un'ansa contratta parete e captazione sembrano aumentate: non va giudicata\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A2)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261027|2|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261027|2|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261027|2|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261027|2|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261027|2|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261027|2|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q2/10 · 🔁 Ripasso — Morfologia contro cinetica*\n\nRM mammaria: massa di 9 mm a margini spiculati, irregolare, con enhancement eterogeneo\\. La curva dinamica è di tipo I \\(persistente\\)\\. Come la classifichi?\n\nA\\) Lesione non valutabile: va ripetuta la RM in un'altra fase del ciclo\nB\\) BI\\-RADS 2: la curva persistente indica una lesione benigna\nC\\) BI\\-RADS 3 con controllo a 6 mesi, perché morfologia e cinetica sono discordanti\nD\\) Sospetta \\(BI\\-RADS 4–5\\) con biopsia: una morfologia sospetta non viene declassata da una curva persistente\n\n||Risposta corretta: D — Nella RM mammaria la morfologia prevale sulla cinetica\\. Margini spiculati e forma irregolare sono i segni più predittivi di carcinoma\\. Una curva persistente si vede anche in carcinomi lobulari, DCIS e tumori ben differenziati, quindi non rassicura\\. La curva serve soprattutto per le lesioni morfologicamente benigne, mai per declassare una lesione sospetta\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A2)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261105|2|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261105|2|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261105|2|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261105|2|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261105|2|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261105|2|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q3/10 · 🔁 Ripasso — Stenosi a prevalenza fibrotica*\n\nRM\\-enterografia, Crohn ileale\\. Stenosi di 4 cm: parete ispessita ma ipointensa in T2 con soppressione del grasso, senza restrizione in DWI, con enhancement scarso nella fase enterica e progressivo nelle fasi tardive \\(7 minuti\\)\\. Dilatazione a monte di 3,5 cm\\. Quale indicazione è più coerente?\n\nA\\) Drenaggio percutaneo urgente\nB\\) Stenosi a prevalenza fibrotica: candidabile a dilatazione endoscopica con palloncino \\(tratto corto\\) o a chirurgia, perché la terapia medica agisce poco sulla fibrosi\nC\\) Nessuna indicazione: senza edema la stenosi non è significativa\nD\\) Aumentare la terapia biologica: è una stenosi attiva che regredirà\n\n||Risposta corretta: B — La fibrosi è povera di acqua: segnale basso in T2, niente restrizione e una presa di contrasto lenta e progressiva, perché il gadolinio si accumula nella matrice fibrosa\\. Senza edema e iperenhancement precoce la componente infiammatoria è scarsa, quindi l'antinfiammatorio rende poco\\. La dilatazione a monte conferma che la stenosi ostacola il transito\\. Le stenosi corte \\(circa 5 cm o meno\\) si possono dilatare per via endoscopica\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261027|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261027|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261027|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261027|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261027|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261027|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q4/10 · 🔁 Ripasso — Quando programmare la RM mammaria*\n\nDonna di 38 anni in premenopausa, ad alto rischio, deve fare una RM mammaria di screening\\. In quale momento del ciclo conviene programmarla e perché?\n\nA\\) Il momento del ciclo è indifferente per la RM\nB\\) Durante le mestruazioni, perché il parenchima è più denso\nC\\) Nella seconda settimana del ciclo \\(circa giorni 7–14\\): l'enhancement di fondo è più basso e le false captazioni sono meno\nD\\) In fase luteale \\(giorni 21–28\\): l'enhancement di fondo è più basso\n\n||Risposta corretta: C — L'enhancement parenchimale di fondo dipende da estrogeni e progesterone ed è massimo in fase luteale e nei primi giorni del ciclo\\. Nella seconda settimana è più basso: meno captazioni benigne che mascherano o simulano lesioni, meno richiami e biopsie inutili\\. Nelle pazienti già con diagnosi di carcinoma non si rinvia l'esame per aspettare la fase giusta\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A3)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261105|3|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261105|3|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261105|3|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261105|3|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261105|3|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261105|3|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q5/10 · 🔁 Ripasso — Carcinoide endobronchiale alla TC*\n\nBroncocele comparso nel lobo superiore destro di un adulto\\. All'origine del bronco occluso c'è un nodulo endobronchiale ben definito di 14 mm, con enhancement intenso e una piccola calcificazione puntiforme, che sporge in parte fuori dal bronco\\. Qual è la diagnosi più probabile?\n\nA\\) Broncolitiasi da istoplasmosi\nB\\) Tumore carcinoide\nC\\) Tappo di muco\nD\\) Amartoma con grasso\n\n||Risposta corretta: B — Il carcinoide è un tumore neuroendocrino molto vascolarizzato: nodulo endobronchiale ben circoscritto, enhancement intenso, calcificazioni in circa un terzo dei casi, spesso con componente extraluminale \\(aspetto a iceberg\\)\\. Il tappo di muco non capta\\. L'amartoma contiene grasso e calcificazioni a popcorn\\. Il broncolita è calcificato per intero e di solito non capta\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261106|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261106|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261106|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261106|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261106|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261106|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q6/10 · 🔁 Ripasso — Atresia bronchiale contro impatto mucoide da ABPA*\n\nDue pazienti con impatto mucoide a dita di guanto\\. Quale insieme di reperti indica un'atresia bronchiale e non un'aspergillosi broncopolmonare allergica \\(ABPA\\)?\n\nA\\) Broncocele singolo, senza continuità con l'ilo, in un segmento iperlucente e oligoemico, in un giovane asintomatico\nB\\) Broncocele che scompare dopo terapia steroidea\nC\\) Muco iperdenso, bronchiectasie centrali bilaterali, asma ed eosinofilia\nD\\) Broncocele bilaterale in più lobi con IgE totali molto alte\n\n||Risposta corretta: A — L'atresia è una lesione congenita singola: il bronco segmentario finisce a fondo cieco, il muco si accumula a valle e il segmento si ventila solo per vie collaterali, quindi è iperlucente e povero di vasi\\. Si scopre spesso per caso, più di frequente all'apico\\-posteriore sinistro\\. L'ABPA è bilaterale, centrale, con muco spesso iperdenso, in un asmatico con eosinofilia e IgE alte, e risponde agli steroidi\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A0)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261106|0|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261106|0|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261106|0|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261106|0|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261106|0|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261106|0|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q7/10 · 🆕 Nuova — Lung\\-RADS 2022 — cisti atipiche*\n\nLDCT di screening, primo esame\\. Lesione cistica di 18 mm nel lobo superiore destro, multiloculata, con setti sottili e parete fino a 2 mm\\. Nessuna componente solida\\. Quale categoria Lung\\-RADS 2022 assegni?\n\nA\\) Lung\\-RADS 1: la cisti non è un nodulo e non si classifica\nB\\) Lung\\-RADS 2: le cisti sono reperti benigni\nC\\) Lung\\-RADS 4A: una cisti multiloculata \\(o a parete spessa\\) è una cisti atipica sospetta\nD\\) Lung\\-RADS 3: controllo a 6 mesi solo se supera 20 mm\n\n||Risposta corretta: C — Lung\\-RADS 2022 ha introdotto le cisti atipiche: la cisti a parete spessa o la cisti multiloculata sono 4A già al primo esame\\. Si sale a 4B se la parete si ispessisce o diventa nodulare, se la cisti multiloculata cresce o se compare una nuova opacità \\(nodulo, vetro smerigliato, consolidazione\\)\\. La cisti a parete sottile e uniloculare resta un reperto benigno\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261221%3A0)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261221|0|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261221|0|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261221|0|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261221|0|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261221|0|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261221|0|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q8/10 · 🆕 Nuova — Evoluzione nel tempo — il confronto con gli esami vecchi*\n\nFumatore di 66 anni in screening\\. Una cisti subpleurica di 22 mm, a parete sottile e stabile da 3 anni, mostra oggi un nodulo solido di 6 mm che sporge nel lume dalla parete\\. Che cosa fai?\n\nA\\) Antibiotico e controllo a 12 mesi\nB\\) Nulla: la cisti è stabile da 3 anni, quindi è benigna\nC\\) Diagnosi di bolla enfisematosa infetta\nD\\) La consideri sospetta per carcinoma associato a cisti: un componente solido nuovo nella parete va classificato come sospetto \\(4B\\) e approfondito\n\n||Risposta corretta: D — Il carcinoma associato a spazi aerei cistici nasce spesso come cisti a parete sottile che dopo anni sviluppa un ispessimento o un nodulo nella parete; la stabilità passata della cisti non protegge dal cambiamento\\. Il segnale è la comparsa o la crescita della componente solida, che si vede solo confrontando con gli esami vecchi\\. L'istotipo più frequente è l'adenocarcinoma\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261221%3A1)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261221|1|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261221|1|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261221|1|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261221|1|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261221|1|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261221|1|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q9/10 · 🆕 Nuova — Diagnosi differenziale — bolla infetta*\n\nBolla enfisematosa nota di 4 cm\\. Oggi febbre e tosse: la bolla ha parete spessa fino a 5 mm, livello idroaereo e consolidazione del parenchima vicino\\. Qual è la gestione più appropriata?\n\nA\\) Biopsia percutanea immediata della parete\nB\\) Classificarla subito come carcinoma associato a cisti e mandarla in chirurgia\nC\\) Trattare l'infezione e ripetere la TC dopo la terapia \\(circa 1–3 mesi\\): un ispessimento infettivo regredisce, quello tumorale persiste o cresce\nD\\) Ignorare il reperto: le bolle non si ammalano\n\n||Risposta corretta: C — Una bolla può infettarsi e riempirsi di liquido: la parete si ispessisce e compare il livello idroaereo, insieme a segni clinici di infezione\\. Il quadro è transitorio\\. Il controllo dopo la terapia separa le due possibilità: regressione nell'infezione, ispessimento o nodulo che persiste o cresce nel carcinoma\\. Il livello idroaereo, la febbre e la consolidazione vicina orientano verso l'infezione\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261221%3A2)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261221|2|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261221|2|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261221|2|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261221|2|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261221|2|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261221|2|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "*Q10/10 · 🆕 Nuova — Novità — Mascalchi et al\\., Radiology 2026*\n\nNell'analisi secondaria di Mascalchi et al\\. \\(Radiology 2026\\) su 1258 tumori polmonari di tre trial di screening \\(NLST, ITALUNG, LUSI\\), che cosa è emerso per i carcinomi associati a spazi aerei cistici?\n\nA\\) Erano circa il 6 % dei tumori diagnosticati allo screening; con Lung\\-RADS 2022 circa tre su quattro sarebbero stati diagnosticati prima; la sopravvivenza era simile a quella dei carcinomi non cistici\nB\\) Lung\\-RADS 2022 non avrebbe cambiato il momento della diagnosi\nC\\) Erano oltre il 30 % dei tumori e avevano sopravvivenza molto più bassa\nD\\) Erano quasi tutti carcinomi a piccole cellule\n\n||Risposta corretta: A — I carcinomi con spazi aerei cistici erano il 6,1 % di quelli diagnosticati allo screening e il 5,4 % degli altri\\. Nelle simulazioni retrospettive Lung\\-RADS 2022, che classifica come sospette le cisti atipiche, avrebbe anticipato la diagnosi in 55 casi su 73 \\(75 %\\)\\. La sopravvivenza specifica a 5 anni era simile a quella dei carcinomi non cistici \\(circa 51 % contro 53 %\\): non sono tumori indolenti da sorvegliare a lungo\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261221%3A3)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true,
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "5 ✅",
+              "callback_data": "q|20261221|3|5"
+            },
+            {
+              "text": "4",
+              "callback_data": "q|20261221|3|4"
+            },
+            {
+              "text": "3",
+              "callback_data": "q|20261221|3|3"
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "callback_data": "q|20261221|3|2"
+            },
+            {
+              "text": "1",
+              "callback_data": "q|20261221|3|1"
+            },
+            {
+              "text": "0 ❌",
+              "callback_data": "q|20261221|3|0"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "method": "sendMessage",
+      "chat_id": "8538175163",
+      "text": "🛠 *Rapporto operativo*\n\n• Callback inbox: 0 · Risposte Form nuove: 0 · Richieste archiviazione: 0\n• Form: nessuna\n• Archiviate: nessuna\n• Carte resettate \\(dimenticate, grace 5 gg\\): 8 — 20261214:0, 20261214:1, 20261214:2, 20261214:3, 20261216:0, 20261216:1, 20261216:2, 20261216:3\n• Pillola: 20261221 — cystic\\-airspace\\-lung\\-cancer \\(torace, L1, auto\\)\n• Ripasso: sì — 20261027:2, 20261105:2, 20261027:1, 20261105:3, 20261106:1, 20261106:0\n• Novità: Mascalchi M et al\\., Radiology 2026 \\(Lung\\-RADS 2022 e carcinomi con spazi aerei cistici\\)\n• Inbox cancellati: 0\n• Paper: nessun PDF nuovo in RadioLearn\\-Papers\n• Backup lunedì: sì\n• Lettere corrette: ADBCBACDCA\n• Rotazione 7 gg \\(prima di oggi\\): \\{'torace': 1, 'addome': 1, 'neuro': 1\\}\n• Warning: nessuna risposta nuova dal Form dal 14/12: i 6 ripassi di oggi sono le stesse carte già inviate il 14 e il 18 dicembre senza risposta \\(il selettore le ripropone finché non vengono valutate\\)",
+      "parse_mode": "MarkdownV2",
+      "disable_web_page_preview": true
+    }
+  ]
+}
