@@ -189,6 +189,52 @@ the user gets nothing.
    have to a sentinel file (e.g. `/tmp/radiolearn/state.partial.json`) and
    warn the user explicitly. Do **not** silently return.
 
+## Formato dell'envelope outbox (CRITICAL, dal 2026-12-21)
+
+`send.py` legge **solo** il blocco `params` di ogni messaggio. I campi della
+chiamata Telegram (`chat_id`, `text`, `parse_mode`, `reply_markup`,
+`disable_web_page_preview`, …) vanno **dentro `params`**, mai allo stesso
+livello di `method`:
+
+```json
+{
+  "pill_id": "20261221",
+  "created_at": "2026-12-21T07:43:00+00:00",
+  "messages": [
+    {"method": "sendMessage",
+     "params": {"chat_id": "8538175163", "text": "…", "parse_mode": "MarkdownV2",
+                "disable_web_page_preview": true,
+                "reply_markup": {"inline_keyboard": [[…]]}}}
+  ]
+}
+```
+
+Helper consigliato nello script:
+
+```python
+def send(text, markup=None, preview=False):
+    p = {"chat_id": CHAT, "text": text, "parse_mode": "MarkdownV2",
+         "disable_web_page_preview": not preview}
+    if markup:
+        p["reply_markup"] = markup          # dict, non stringa JSON
+    msgs.append({"method": "sendMessage", "params": p})
+```
+
+e prima di `build_delivery` un controllo:
+
+```python
+assert all(m.get("method") and m.get("params", {}).get("text") for m in msgs)
+```
+
+**Il guasto del 2026-12-21.** L'envelope era stato scritto «piatto»
+(`{"method": "sendMessage", "chat_id": …, "text": …}`). `send.py` ha letto
+`params = {}` e Telegram ha risposto `400 Bad Request: message text is empty`
+al primo messaggio. L'Action si ferma al primo errore e tiene il file, quindi
+non è partito nulla e non ci sono stati doppioni. La correzione è stata una
+seconda PR con il solo `outbox/<pill_id>.json` riscritto nel formato giusto.
+Se l'`🤖 Outbox drained` non arriva, il primo controllo è il log di
+*Send to Telegram* (`gh api repos/<repo>/actions/jobs/<job_id>/logs`).
+
 ## Persistence order (non-negotiable)
 
 FASE 9 set: `sm2_state.json`, `pills_log/<YYYY-MM-DD>.md`, `topics_log.json`,
