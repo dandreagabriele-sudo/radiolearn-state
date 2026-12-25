@@ -10233,7 +10233,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261027:2": {
       "ef": 2.6,
@@ -10257,7 +10257,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261027:3": {
       "ef": 2.04,
@@ -10779,7 +10779,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261105:3": {
       "ef": 2.36,
@@ -10803,7 +10803,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261106:0": {
       "ef": 2.6,
@@ -10827,7 +10827,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261106:1": {
       "ef": 2.46,
@@ -10851,7 +10851,7 @@
           "source": "user"
         }
       ],
-      "last_presented": "2026-12-21"
+      "last_presented": "2026-12-25"
     },
     "20261106:2": {
       "ef": 1.7,
@@ -12461,6 +12461,42 @@
       "last_quality": null,
       "history": [],
       "last_presented": "2026-12-21"
+    },
+    "20261225:0": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-25",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-25"
+    },
+    "20261225:1": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-25",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-25"
+    },
+    "20261225:2": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-25",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-25"
+    },
+    "20261225:3": {
+      "ef": 2.5,
+      "interval": 0,
+      "repetitions": 0,
+      "next_review": "2026-12-25",
+      "last_quality": null,
+      "history": [],
+      "last_presented": "2026-12-25"
     }
   },
   "history": [
@@ -12474,21 +12510,21 @@
     {
       "pill_id": "20260515",
       "date": "2026-05-15",
-      "topic": "Hot cross bun sign — Multiple System Atrophy cerebellare (MSA-C)",
+      "topic": "Hot cross bun sign \u2014 Multiple System Atrophy cerebellare (MSA-C)",
       "n_questions": 4,
       "review_included": false
     },
     {
       "pill_id": "20260517",
       "date": "2026-05-17",
-      "topic": "Central dot sign — malattia di Caroli",
+      "topic": "Central dot sign \u2014 malattia di Caroli",
       "n_questions": 4,
       "review_included": false
     },
     {
       "pill_id": "20260518",
       "date": "2026-05-18",
-      "topic": "Reversed halo / atoll sign — Cryptogenic Organizing Pneumonia (COP)",
+      "topic": "Reversed halo / atoll sign \u2014 Cryptogenic Organizing Pneumonia (COP)",
       "n_questions": 4,
       "review_included": true,
       "review_card_id": "20260514:0"
@@ -12496,7 +12532,7 @@
     {
       "pill_id": "20260519",
       "date": "2026-05-19",
-      "topic": "Luftsichel sign — collasso del lobo superiore sinistro (LUL)",
+      "topic": "Luftsichel sign \u2014 collasso del lobo superiore sinistro (LUL)",
       "n_questions": 4,
       "review_included": false
     },
@@ -12510,14 +12546,14 @@
     {
       "pill_id": "20260524",
       "date": "2026-05-24",
-      "topic": "Crazy paving pattern — HRCT polmonare (DD)",
+      "topic": "Crazy paving pattern \u2014 HRCT polmonare (DD)",
       "n_questions": 4,
       "review_included": false
     },
     {
       "pill_id": "20260525",
       "date": "2026-05-25",
-      "topic": "Tree-in-bud pattern — HRCT polmonare (DD)",
+      "topic": "Tree-in-bud pattern \u2014 HRCT polmonare (DD)",
       "n_questions": 4,
       "review_included": true,
       "review_card_id": "20260523:0"
@@ -12525,14 +12561,14 @@
     {
       "pill_id": "20260527",
       "date": "2026-05-27",
-      "topic": "Focal Nodular Hyperplasia (FNH) — MR con Gd-EOB-DTPA (Primovist)",
+      "topic": "Focal Nodular Hyperplasia (FNH) \u2014 MR con Gd-EOB-DTPA (Primovist)",
       "n_questions": 4,
       "review_included": false
     },
     {
       "pill_id": "20260528",
       "date": "2026-05-28",
-      "topic": "Mosaic attenuation pattern — HRCT (DD vie aeree vs vascolare vs infiltrativo)",
+      "topic": "Mosaic attenuation pattern \u2014 HRCT (DD vie aeree vs vascolare vs infiltrativo)",
       "n_questions": 4,
       "review_included": true,
       "review_card_ids": [
@@ -12544,7 +12580,7 @@
     {
       "pill_id": "20260603",
       "date": "2026-06-03",
-      "topic": "Late Gadolinium Enhancement (LGE) patterns on Cardiac MRI — ischemic vs non-ischemic cardiomyopathies (DD)",
+      "topic": "Late Gadolinium Enhancement (LGE) patterns on Cardiac MRI \u2014 ischemic vs non-ischemic cardiomyopathies (DD)",
       "n_questions": 7,
       "review_included": true,
       "review_card_ids": [
@@ -12556,12 +12592,12 @@
     {
       "pill_id": "20260622",
       "date": "2026-06-22",
-      "topic": "Compartimenti mediastinici ITMIG (prevascolare/viscerale/paravertebrale) e DD delle masse del compartimento prevascolare (le «4 T» + iperplasia timica)",
+      "topic": "Compartimenti mediastinici ITMIG (prevascolare/viscerale/paravertebrale) e DD delle masse del compartimento prevascolare (le \u00ab4 T\u00bb + iperplasia timica)",
       "n_questions": 4,
       "review_included": false
     }
   ],
-  "last_review_inclusion_date": "2026-12-21",
+  "last_review_inclusion_date": "2026-12-25",
   "processed_update_ids": [
     868431590,
     868431643,

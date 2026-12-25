@@ -1258,5 +1258,12 @@
     "domain": "torace",
     "level": 1,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-25",
+    "tag": "cervical-cancer-figo-mri",
+    "domain": "altro",
+    "level": 3,
+    "source": "auto"
   }
 ]

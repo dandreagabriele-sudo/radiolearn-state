@@ -1,0 +1,488 @@
+{
+  "pill_id": "20261225",
+  "created_at": "2026-12-25T07:43:59+00:00",
+  "messages": [
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*🩻 Pillola del giorno — RM altri distretti: pelvi femminile \\(Livello 3\\)\nCarcinoma della cervice uterina: come la RM decide lo stadio FIGO 2018*\n\nPerché conta\\. Dal 2018 la stadiazione FIGO del carcinoma della cervice ammette l'imaging \\(la lettera «r» indica lo stadio assegnato con l'imaging\\): la RM è diventata l'esame che misura il tumore e guarda parametrio, vagina, vescica e retto\\. Dallo stadio dipende la scelta tra chirurgia \\(stadi iniziali\\) e chemioradioterapia \\(malattia localmente avanzata\\)\\.\n\nAnatomia in T2\\. Lo stroma cervicale, fibroso e ricco di collagene, è scuro \\(ipointenso\\) in T2: è l'«anello» di riferimento\\. Il tumore è più chiaro \\(intermedio\\-iperintenso\\) in T2 e ha restrizione in DWI \\(alto segnale a b alto, ADC basso\\)\\. L'utero e la vagina fanno da cornice; il parametrio è il tessuto adiposo\\-connettivale ai lati della cervice, con i vasi uterini e l'uretere\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Il protocollo in breve*\n\n• T2 sagittale: estensione craniocaudale, vagina, vescica e retto\\.\n• T2 assiale obliqua perpendicolare al canale cervicale \\(alta risoluzione, piccolo campo di vista\\): è la sequenza del parametrio\\.\n• T2 coronale obliqua parallela al canale\\.\n• DWI: aiuta a vedere il tumore piccolo e i limiti della lesione\\.\n• Antiperistaltico per ridurre i movimenti intestinali; gel vaginale facoltativo per distendere i fornici\\.\n• La dinamica con gadolinio non è di routine: serve soprattutto quando si valuta una chirurgia conservativa della fertilità\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Gli stadi che la RM decide \\(FIGO 2018, semplificato\\)*\n\n• IB1 ≤ 2 cm · IB2 \\> 2 e ≤ 4 cm · IB3 \\> 4 cm — tumore confinato alla cervice: conta il diametro massimo\\.\n• IIA — due terzi superiori della vagina, senza parametrio \\(IIA1 ≤ 4 cm, IIA2 \\> 4 cm\\)\\.\n• IIB — invasione del parametrio, senza arrivare alla parete pelvica\\.\n• IIIA — terzo inferiore della vagina\\.\n• IIIB — parete pelvica e/o idronefrosi \\(o rene muto\\) da causa tumorale\\.\n• IIIC1 / IIIC2 — linfonodi pelvici / para\\-aortici \\(r \\= con imaging, p \\= con istologia\\)\\.\n• IVA — mucosa di vescica o retto · IVB — metastasi a distanza\\.\n\nDue regole pratiche: l'idronefrosi da tumore porta a IIIB qualunque sia il diametro; l'edema bolloso della mucosa vescicale da solo non basta per il IVA\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Il parametrio: la domanda chiave*\n\n• Anello stromale ipointenso integro tutto intorno → invasione parametriale molto improbabile \\(alto valore predittivo negativo\\)\\.\n• Segni di invasione: interruzione a tutto spessore dell'anello, margine spiculato o nodulare verso il grasso parametriale, vasi parametriali inglobati, uretere avvolto\\.\n• Trappola: dopo conizzazione o biopsia l'edema e l'infiammazione attorno al tumore possono simulare invasione e far sovrastimare lo stadio\\. La DWI aiuta a separare il tumore \\(ristretto\\) dall'edema\\.\n\nTake\\-home\n• Il tumore è chiaro in T2 su uno stroma scuro: l'anello scuro è il bordo da controllare\\.\n• Diametro: 2 e 4 cm sono le soglie dello stadio IB\\.\n• Anello integro \\= parametrio quasi sicuramente libero\\.\n• Idronefrosi \\= IIIB; mucosa di vescica o retto \\= IVA\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🔗 Connessioni\n• Storia della medicina: George Papanicolaou descrisse le cellule tumorali nello striscio vaginale negli anni '20 e '40 del Novecento; il «Pap test» è diventato il primo screening oncologico di popolazione\\. Harald zur Hausen ha ricevuto il Nobel per la Medicina nel 2008 per aver dimostrato il ruolo del papillomavirus umano \\(HPV\\) nel carcinoma della cervice\\.\n• Sanità pubblica: l'OMS ha lanciato nel 2020 la strategia per eliminare il carcinoma della cervice come problema di sanità pubblica, con gli obiettivi «90\\-70\\-90» al 2030 \\(vaccinazione HPV, screening, trattamento\\)\\.\n• Fisica: lo stroma cervicale è scuro in T2 perché il collagene denso lega l'acqua e accorcia il T2: lo stesso motivo per cui sono scuri tendini e legamenti\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*🆕 Novità dalla letteratura*\n\nBonatti M, Avesani G et al\\. «Preoperative staging of cervical cancer: time to shift from cystoscopy to MRI»\\. European Radiology 2026;36:3033–3042 \\(online ottobre 2025\\)\\.\n\nDomanda: la cistoscopia, ancora usata per confermare lo stadio IVA, serve davvero se c'è la RM?\nDisegno: studio retrospettivo in due centri italiani, 214 donne con carcinoma della cervice stadiate con RM e cistoscopia\\. Invasione della parete vescicale alla RM \\= almeno tre criteri su quattro: perdita del piano adiposo cervice\\-vescica, ispessimento della parete, perdita dell'ipointensità T2 della parete, crescita endoluminale\\.\nRisultati: la cistoscopia ha trovato infiltrazione mucosa nel 7,0% delle pazienti, tutte con invasione già visibile alla RM; nessuna paziente senza invasione alla RM aveva infiltrazione alla cistoscopia\\. L'invasione definita alla RM era un fattore di rischio indipendente per recidiva \\(OR 2,24; p \\= 0,047\\) e mortalità \\(OR 3,55; p \\= 0,006\\); l'infiltrazione cistoscopica no\\.\nPer la pratica: una RM negativa per la vescica potrebbe rendere superflua la cistoscopia, riservandola ai casi dubbi\\. È uno studio retrospettivo con follow\\-up mediano di 32 mesi: il cambio di pratica è proposto, non ancora raccomandato dalle linee guida\\.\n\n[Abstract \\(DOI\\)](https://doi.org/10.1007/s00330-025-12039-5)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*🖼 Immagini*\n• [Radiopaedia — MRI reporting guidelines for cervical cancer](https://radiopaedia.org/articles/mri-reporting-guidelines-for-cervical-cancer)\n• [Radiopaedia — caso: carcinoma della cervice stadio IIB](https://radiopaedia.org/cases/cancer-cervix-stage-iib)\n• [Radiopaedia — Cervical cancer \\(articolo\\)](https://radiopaedia.org/articles/cervical-cancer)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": false
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q1\\. 🔁 Ripasso — RM\\-enterografia — ansa collassata*\n\nRM\\-enterografia per Crohn: nelle sequenze assiali due anse ileali paiono ispessite e captanti, ma il paziente ha bevuto solo 400 ml di soluzione e non ha ricevuto antiperistaltico\\. Qual è la condotta più corretta?\n\nA\\) Affidarsi alla sola DWI, che non risente del grado di distensione\nB\\) Ripetere l'esame con mezzo di contrasto positivo a base di bario\nC\\) Giudicare l'attività solo su anse ben distese: ricontrollare i segmenti in altre sequenze o nelle cine, e nei prossimi esami garantire 1–1,5 L di soluzione iperosmolare in 45–60 minuti e un antiperistaltico ev\nD\\) Refertare attività infiammatoria in entrambi i segmenti, perché l'iperenhancement mucoso è il segno più sensibile\n\n||Risposta corretta: C — Un'ansa non distesa accosta le pliche: lo spessore si somma e la mucosa ravvicinata sembra captare di più, con falsi positivi di attività \\(anche in DWI, dove le anse collassate possono restringere\\)\\. La distensione si ottiene con un volume adeguato di soluzione iperosmolare \\(mannitolo o PEG\\) e un antiperistaltico; un segmento dubbio si rivaluta nelle sequenze successive o nelle cine, dove la peristalsi lo distende\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261027|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261027|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261027|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261027|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261027|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261027|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q2\\. 🔁 Ripasso — RM mammaria — washout benigno*\n\nRM mammaria: nodulo di 7 mm nel quadrante supero\\-esterno, ovale, margini netti, con un'incisura contenente grasso \\(segnale che si annulla con la soppressione del grasso\\), curva con washout\\. Interpretazione?\n\nA\\) Carcinoma duttale invasivo: il washout impone la biopsia\nB\\) Linfonodo intramammario: forma reniforme con ilo adiposo; il washout è atteso per l'alta vascolarizzazione\nC\\) Fibroadenoma mixoide\nD\\) Cisti complicata\n\n||Risposta corretta: B — Il washout nasce da afflusso rapido e spazio extracellulare ridotto: lo fanno anche lesioni benigne molto vascolarizzate e cellulari\\. Il linfonodo intramammario, tipico nel quadrante supero\\-esterno, ha forma reniforme e ilo adiposo, e lavora come un tessuto ricco di vasi: la morfologia vince sulla curva\\. Il fibroadenoma mixoide, con stroma ampio e ricco d'acqua, dà invece una curva persistente; la cisti non capta\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261105|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261105|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261105|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261105|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261105|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261105|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q3\\. 🔁 Ripasso — RM\\-enterografia — stenosi mista*\n\nStenosi dell'ileo terminale: parete iperintensa in T2 con edema, DWI ristretta, iperenhancement mucoso stratificato in fase enterica, e dilatazione a monte di 3,5 cm\\. Come si interpreta?\n\nA\\) Stenosi solo infiammatoria: la dilatazione a monte si risolverà con la terapia\nB\\) Falsa stenosi da peristalsi, da ignorare\nC\\) Stenosi solo fibrotica, perché c'è dilatazione a monte\nD\\) Stenosi con infiammazione attiva in cui può coesistere fibrosi: la dilatazione a monte oltre 3 cm indica una stenosi significativa, e l'infiammazione non esclude la componente fibrotica\n\n||Risposta corretta: D — Infiammazione e fibrosi coesistono quasi sempre: i segni di attività \\(edema in T2, restrizione, iperenhancement stratificato\\) non escludono il collagene sottostante, che la RM sottostima proprio quando l'infiammazione è vivace\\. La dilatazione a monte oltre 3 cm definisce una stenosi emodinamicamente significativa\\. Il referto descrive entrambe le componenti; la decisione \\(escalation del biologico, dilatazione, chirurgia\\) è multidisciplinare\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261027|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261027|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261027|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261027|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261027|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261027|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q4\\. 🔁 Ripasso — RM mammaria — BPE e terapia endocrina*\n\nDonna di 46 anni in tamoxifene dopo carcinoma mammario, RM di sorveglianza\\. Rispetto alla RM pre\\-terapia, che cosa ci si aspetta dall'enhancement parenchimale di fondo \\(BPE\\)?\n\nA\\) Riduzione, per l'effetto anti\\-estrogenico sul parenchima\nB\\) Aumento solo nella fase luteale\nC\\) Aumento, perché il tamoxifene è un estrogeno\nD\\) Nessuna variazione: il BPE dipende solo dall'età\n\n||Risposta corretta: A — Il BPE riflette la vascolarizzazione del parenchima, guidata dagli ormoni: è massimo in fase luteale, in allattamento e in terapia ormonale sostitutiva\\. Tamoxifene e inibitori dell'aromatasi lo riducono; un BPE che non cala in terapia, o che risale, è stato associato a una risposta peggiore\\. Nelle donne in età fertile senza terapia si programma l'esame nella seconda settimana del ciclo\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A3)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261105|3|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261105|3|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261105|3|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261105|3|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261105|3|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261105|3|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q5\\. 🔁 Ripasso — Broncocele acquisito — carcinoide*\n\nUomo di 45 anni, non fumatore, polmoniti ricorrenti nel lobo medio\\. TC con mezzo di contrasto: broncocele nel bronco del lobo medio a valle di una piccola lesione endoluminale fortemente captante, con una calcificazione puntiforme\\. Diagnosi più probabile?\n\nA\\) Atresia bronchiale congenita\nB\\) Tumore carcinoide tipico endobronchiale\nC\\) Broncolitiasi da linfonodo calcifico isolato\nD\\) Aspergillosi broncopolmonare allergica\n\n||Risposta corretta: B — Un broncocele acquisito nell'adulto chiede una causa ostruttiva\\. Il carcinoide è il tipico tumore endobronchiale centrale del giovane adulto, anche non fumatore: ipervascolare \\(forte enhancement\\), calcificato in circa un terzo dei casi, spesso con componente endo\\- ed esoluminale \\(a iceberg\\)\\. L'atresia è congenita con moncone cieco e senza lesione captante; l'ABPA è multifocale in un asmatico; il broncolito è un calcio senza componente tissutale captante\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261106|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261106|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261106|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261106|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261106|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261106|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q6\\. 🔁 Ripasso — Atresia bronchiale — TC in espirio*\n\nSospetta atresia bronchiale segmentale: che cosa mostra tipicamente la TC in espirio nel segmento iperlucente?\n\nA\\) Il segmento diventa più denso del parenchima circostante\nB\\) Il segmento si svuota più in fretta del resto del polmone\nC\\) Il broncocele si svuota d'aria e diventa più visibile\nD\\) Il segmento resta iperlucente e non riduce il volume \\(intrappolamento aereo\\), mentre il parenchima normale aumenta di densità\n\n||Risposta corretta: D — Il segmento atresico si ventila solo per via collaterale \\(pori di Kohn, canali di Lambert e di Martin\\), ad alta resistenza: l'aria entra in inspirio ma esce male in espirio\\. Così, mentre il polmone sano si svuota e aumenta di densità, il segmento resta iperlucente e di volume invariato\\. Il broncocele è muco, non aria, e non cambia con il respiro\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A0)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261106|0|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261106|0|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261106|0|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261106|0|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261106|0|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261106|0|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q7\\. 🆕 Nuova*\n\nCarcinoma squamoso della cervice: alla RM il tumore misura 3 cm, è confinato alla cervice, l'anello stromale ipointenso è integro e non ci sono linfonodi sospetti\\. Stadio FIGO 2018?\n\nA\\) IB2\nB\\) IIA1\nC\\) IB3\nD\\) IB1\n\n||Risposta corretta: A — Nel FIGO 2018 lo stadio IB si divide per diametro massimo: IB1 fino a 2 cm, IB2 oltre 2 e fino a 4 cm, IB3 oltre 4 cm\\. Il tumore di 3 cm confinato alla cervice è quindi IB2\\. Lo stadio IIA richiederebbe l'estensione ai due terzi superiori della vagina\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261225%3A0)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261225|0|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261225|0|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261225|0|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261225|0|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261225|0|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261225|0|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q8\\. 🆕 Nuova*\n\nNella T2 assiale obliqua perpendicolare al canale cervicale l'anello di stroma cervicale ipointenso attorno al tumore è integro su tutta la circonferenza\\. Che cosa si può dire del parametrio?\n\nA\\) L'invasione è probabile, perché il tumore è a contatto con l'anello\nB\\) La T2 non valuta il parametrio, serve la PET\nC\\) L'invasione parametriale è molto improbabile: un anello integro ha un alto valore predittivo negativo\nD\\) Serve sempre la fase dinamica con gadolinio per escluderne l'invasione\n\n||Risposta corretta: C — Lo stroma cervicale fibroso è scuro in T2 e il tumore è più chiaro: se il bordo scuro resta integro tutto intorno, il tumore non è uscito dalla cervice e l'invasione del parametrio è molto improbabile \\(alto valore predittivo negativo\\)\\. L'invasione si sospetta quando l'anello si interrompe a tutto spessore con margine spiculato o nodulare verso il grasso o i vasi parametriali inglobati\\. La sequenza chiave è la T2 ad alta risoluzione orientata sulla cervice; la dinamica non è di routine\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261225%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261225|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261225|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261225|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261225|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261225|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261225|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q9\\. 🆕 Nuova*\n\nCarcinoma della cervice di 3,5 cm con invasione del parametrio sinistro che raggiunge l'uretere, con idronefrosi sinistra; nessun linfonodo sospetto\\. Stadio FIGO 2018?\n\nA\\) IIB, perché il tumore invade il parametrio\nB\\) IB2, perché conta solo il diametro\nC\\) IVA, perché coinvolge le vie urinarie\nD\\) IIIB: l'idronefrosi da tumore porta allo stadio IIIB indipendentemente dalle dimensioni\n\n||Risposta corretta: D — Idronefrosi o rene non funzionante da causa tumorale e l'estensione alla parete pelvica definiscono lo stadio IIIB, qualunque sia il diametro\\. Il IIB è l'invasione parametriale che non arriva alla parete pelvica e non dà idronefrosi\\. Il IVA richiede l'invasione della mucosa di vescica o retto, non dell'uretere\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261225%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261225|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261225|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261225|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261225|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261225|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261225|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q10\\. 🆕 Nuova*\n\nNello studio di Bonatti et al\\. \\(Eur Radiol, 2026\\) su 214 pazienti, quale reperto è risultato un fattore di rischio indipendente per recidiva e mortalità?\n\nA\\) L'infiltrazione della mucosa vescicale alla cistoscopia\nB\\) Il solo edema bolloso della mucosa vescicale\nC\\) L'invasione della parete vescicale definita alla RM \\(almeno tre criteri su quattro\\)\nD\\) La sola perdita del piano adiposo tra cervice e vescica\n\n||Risposta corretta: C — La RM definiva l'invasione della parete vescicale con almeno tre criteri su quattro: perdita del piano adiposo cervice\\-vescica, ispessimento della parete, perdita della normale ipointensità T2 della parete, crescita endoluminale\\. Questa definizione era un fattore di rischio indipendente per recidiva \\(OR 2,24\\) e mortalità \\(OR 3,55\\); l'infiltrazione mucosa vista in cistoscopia no\\. Un singolo segno, come la perdita del piano adiposo o l'edema bolloso, non basta per parlare di invasione\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261225%3A3)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261225|3|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261225|3|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261225|3|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261225|3|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261225|3|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261225|3|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*🛠 Rapporto operativo*\n• Callback inbox: 0 · Risposte Form nuove: 0 · Richieste archiviazione: 0\n• Archiviate: nessuna\n• Carte resettate \\(dimenticate, grace 5 gg\\): 0\n• Pillola: 20261225 — cervical\\-cancer\\-figo\\-mri \\(altro, L3, auto\\)\n• Ripasso: sì — 20261027:2, 20261105:2, 20261027:1, 20261105:3, 20261106:1, 20261106:0\n• Novità: Bonatti M et al\\., Eur Radiol 2026 \\(RM vs cistoscopia nella stadiazione del carcinoma della cervice\\)\n• Inbox cancellati: 0\n• Paper: nessun PDF nuovo in RadioLearn\\-Papers\n• Lettere corrette: CBDABDACDC\n• Rotazione 7 gg \\(prima di oggi\\): \\{'neuro': 1, 'torace': 1\\} \\+ recupero di mercoledì 20260527 \\(fnh\\-liver\\-mr, L2\\)\n• Warning: nessuna risposta nuova dal Form dal 14/12: i 6 ripassi riguardano di nuovo le stesse carte del 21/12 \\(nuove domande sugli stessi concetti\\), perché restano senza valutazione",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    }
+  ]
+}
