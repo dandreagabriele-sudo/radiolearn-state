@@ -1,0 +1,515 @@
+{
+  "pill_id": "20261228",
+  "created_at": "2026-12-28T07:44:20+00:00",
+  "messages": [
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "📊 *Riepilogo settimanale RadioLearn*\n━━━━━━━━━━━━━━━━━━━━━━\n🎯 Pillole inviate: 2 \\+ 1 recupero\n✅ Quiz risposti: 0/8 \\(0%\\)\n⭐ Qualità media: 0\\.0 / 5\n🔁 Carte dimenticate: 20\n🏆 Carte mature \\(\\>21gg\\): 9\n♻️ Recupero: 0/4 della pillola 20260527\n━━━━━━━━━━━━━━━━━━━━━━",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🧠 *Teaching pill 20261228*\n*LI\\-RADS v2024: la risposta al trattamento dell'HCC in TC/RM*\nRM Addome · Livello 2 · 6 ripassi \\+ 4 nuove\n\n*Perché un algoritmo dedicato*\nDopo un trattamento locoregionale l'aspetto del fegato cambia: necrosi, iperemia, fibrosi, emorragia\\. Il LI\\-RADS diagnostico \\(LR\\-1…LR\\-5, LR\\-M\\) non va applicato a una lesione trattata: serve il Treatment Response Assessment \\(TRA\\)\\. Si applica a HCC dimostrati istologicamente o presunti \\(LR\\-4, LR\\-5, LR\\-M\\) trattati in un paziente ad alto rischio, e ogni lesione trattata si valuta a ogni controllo\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Le categorie \\(algoritmo non radiante\\)*\n• Nonevaluable: esame inadeguato o fasi mancanti\\.\n• Nonviable: nessun enhancement della lesione, oppure solo il pattern atteso per quel trattamento\\.\n• Equivocal: enhancement atipico rispetto al pattern atteso, che però non soddisfa i criteri di vitalità\\.\n• Viable: tessuto nodulare, massiforme o spesso e irregolare, dentro o lungo la zona trattata, con almeno uno tra APHE, washout o enhancement simile a quello prima del trattamento\\.\nIn caso di dubbio tra due categorie si sceglie quella meno certa \\(Equivocal\\)\\. Le serie istopatologiche mostrano che una quota consistente degli Equivocal contiene tumore vitale: si controllano a breve, non si chiudono\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*La novità 2024: due algoritmi*\nLa versione 2024 divide il TRA in due algoritmi\\. Quello non radiante vale per ablazione, chemioembolizzazione \\(TACE\\), embolizzazione blanda e per il margine di resezione chirurgica\\. Quello radiante vale per radioembolizzazione \\(TARE/Y\\-90\\) e radioterapia esterna, compresa la SBRT\\. Il motivo: dopo le radiazioni la risposta è lenta\\. L'APHE e talvolta il washout possono persistere per molti mesi anche quando il tumore risponde, e con il vecchio algoritmo queste lesioni venivano dette «vitali»\\. La v2024 radiante introduce la categoria Nonprogressing: enhancement massiforme stabile o in riduzione\\. Viable resta per l'enhancement nuovo o in crescita\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Pattern attesi e trappole*\n• Ablazione: orletto perilesionale sottile, liscio e concentrico nei primi mesi, da iperemia e tessuto di granulazione: non è tumore\\. Allarme: un nodulo eccentrico o un ispessimento irregolare del margine\\.\n• TACE con lipiodol: alla TC il lipiodol iperdenso nasconde l'enhancement; la RM non ne risente\\. La necrosi coagulativa ed emorragica è spesso iperintensa in T1 prima del contrasto: le immagini di sottrazione sono indispensabili\\.\n• Radiazioni: alterazioni del parenchima peritumorale \\(enhancement geografico, retrazione capsulare\\) e APHE persistente\\. Bisogna giudicare la tendenza nel tempo, non il singolo esame\\.\n• DWI e fase epatobiliare aiutano a orientarsi, ma non sono criteri dell'algoritmo\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Tempistica e referto*\nPrimo controllo di solito a circa 4 settimane dopo ablazione o TACE; dopo radiazioni gli intervalli sono di circa 3 mesi, perché la risposta matura lentamente\\. Nel referto: categoria TRA per ogni lesione trattata, dimensioni della componente vitale se presente \\(misurata senza la parte necrotica\\), confronto con l'esame precedente e categoria diagnostica separata per le lesioni nuove non trattate\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Take\\-home*\n• Lesione trattata \\= algoritmo TRA, mai le categorie LR\\-5/LR\\-M\\.\n• Vitale \\= tessuto nodulare/massiforme/spesso\\-irregolare con APHE, washout o enhancement come prima\\.\n• Orletto liscio e sottile dopo ablazione \\= atteso\\.\n• Dopo TACE con lipiodol: RM con sottrazione\\.\n• Dopo radiazioni: algoritmo separato; APHE stabile o in riduzione \\= Nonprogressing\\.\n• Nel dubbio Equivocal, e controllo ravvicinato\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🔗 *Connessioni*\n\n*Fisica — perché la sottrazione*\nLa metemoglobina e le proteine della necrosi accorciano il T1, come il gadolinio\\. Sottraendo l'immagine pre\\-contrasto da quella post\\-contrasto resta solo l'accorciamento del T1 dovuto al mezzo di contrasto: è lo stesso principio dell'angiografia digitale a sottrazione, che dagli anni '80 cancella le ossa per mostrare i vasi\\.\n\n*Storia — Lipiodol*\nIl Lipiodol è olio di semi di papavero iodato, sintetizzato in Francia all'inizio del Novecento\\. Nacque come mezzo di contrasto per mielografia e broncografia; la sua affinità per i noduli di HCC, che lo trattengono a lungo, è stata sfruttata dagli anni '80 in Giappone per la chemioembolizzazione\\.",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🆕 *Novità dalla letteratura*\n\n_LI\\-RADS CT/MRI Nonradiation Treatment Response Assessment Version 2024 for Detecting Local Recurrence of Surgically Resected Hepatocellular Carcinoma_\nChiu et al\\., AJR Am J Roentgenol 2026;226\\(3\\):e2533787\n\nDomanda: l'algoritmo TRA non radiante v2024, applicato al margine di resezione, riconosce la recidiva locale dopo resezione di HCC meglio dell'algoritmo diagnostico v2018? Disegno: studio retrospettivo su 200 pazienti operati \\(142 uomini, età mediana 67 anni\\), con almeno una TC o RM eseguita a 6 mesi o più dall'intervento e follow\\-up mediano di 30,5 mesi\\. Risultati: con la v2024 la categoria Viable al margine è stata assegnata in 56 pazienti \\(28,0%\\), contro LR\\-5, LR\\-M o LR\\-TIV al margine in 52 pazienti \\(26,0%\\) con la v2018\\. La diagnosi è arrivata molto prima, con una mediana di 5,1 mesi contro 12,0, e l'accordo interlettore è stato sostanziale \\(κ 0,71\\)\\. Impatto: la v2024 legittima la lettura del margine di resezione come una «zona trattata», con i criteri TRA, invece di aspettare che la recidiva diventi un LR\\-5\\.\n\n[📄 Abstract su PubMed](https://pubmed.ncbi.nlm.nih.gov/41190834/)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🖼 *Immagini e fonti*\n\n• [ACR — LI\\-RADS CT/MRI Nonradiation TRA v2024 Core \\(PDF\\)](https://ACR.org/-/media/ACR/Files/RADS/LI-RADS/LI-RADS-CTMR-Nonradiation-TRA-v2024-Core.pdf)\n• [ACR — LI\\-RADS CT/MRI Radiation TRA v2024 Core \\(PDF\\)](https://www.acr.org/-/media/ACR/Files/RADS/LI-RADS/LI-RADS-CTMR-Radiation-TRA-v2024-Core.pdf)\n• [Insights into Imaging \\(ESR\\) — review con casi di LR\\-TR](https://link.springer.com/doi/10.1186/s13244-019-0801-z)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": false
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q1/10 · 🔁 Ripasso — RM\\-enterografia nel Crohn*\n\nRM\\-enterografia: nella prima serie T1 post\\-contrasto un tratto di ileo distale appare ispessito \\(6 mm\\) e iperenhancing, ma nelle cine\\-sequenze T2 lo stesso tratto si distende a 2,5 cm e la parete torna sottile\\. Come lo refertate?\n\nA\\) Segmento attivo: l'iperenhancement mucoso basta per la diagnosi\nB\\) Reperto non valutabile: l'esame va ripetuto con doppia dose di antiperistaltico\nC\\) Pseudo\\-ispessimento da ansa collassata/peristalsi: non attivo, perché si valuta solo l'ansa ben distesa\nD\\) Stenosi fibrotica, perché la parete cambia aspetto tra le serie\n\n||Risposta corretta: C — Pliche accostate di un'ansa non distesa sommano spessore e la mucosa ravvicinata sembra captare di più\\. Se nelle cine o nelle serie successive l'ansa si distende e la parete è sottile, si tratta di peristalsi, non di malattia\\. Una stenosi fibrotica invece resta fissa in tutte le serie\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261027|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261027|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261027|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261027|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261027|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261027|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q2/10 · 🔁 Ripasso — RM mammaria: curve di enhancement*\n\nModello farmacocinetico di Tofts applicato a una RM mammaria dinamica: quale combinazione di parametri produce tipicamente una curva di tipo III \\(washout\\)?\n\nA\\) Ktrans basso e ve alto\nB\\) Ktrans alto e ve basso\nC\\) Ktrans basso e ve basso\nD\\) Ktrans alto e ve alto\n\n||Risposta corretta: B — Ktrans è la permeabilità per il flusso \\(il rubinetto\\), ve è il volume extracellulare \\(la vasca\\)\\. Il carcinoma ha vasi neoformati permeabili \\(Ktrans alto\\) e alta cellularità \\(ve piccolo\\): si riempie subito e il contrasto torna in circolo appena la concentrazione plasmatica scende\\. Un tessuto fibroso o uno stroma ampio \\(ve grande, Ktrans basso\\) dà la curva persistente\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261105|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261105|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261105|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261105|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261105|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261105|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q3/10 · 🔁 Ripasso — RM\\-enterografia nel Crohn: fibrosi vs infiammazione*\n\nPerché nella stenosi ileale prevalentemente fibrotica l'enhancement della parete cresce progressivamente dalla fase enterica alla fase a 7 minuti?\n\nA\\) Il gadolinio viene captato attivamente dai fibroblasti\nB\\) La fibrosi contiene vasi neoformati più permeabili di quelli dell'infiammazione\nC\\) È un artefatto da peristalsi residua nelle fasi tardive\nD\\) Il collagene amplia lo spazio extracellulare e ha flusso basso: il gadolinio entra lentamente e si accumula, come nel late enhancement miocardico\n\n||Risposta corretta: D — Lo stesso principio del late gadolinium enhancement cardiaco: il tessuto fibrotico ha poca perfusione e un interstizio espanso\\. Il mezzo di contrasto extracellulare entra piano e ne esce ancora più lentamente, per cui l'enhancement cresce nel tempo\\. Insieme al basso segnale T2 e all'assenza di restrizione in DWI orienta verso la componente fibrotica, candidata a dilatazione o chirurgia più che all'escalation del biologico\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261027%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261027|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261027|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261027|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261027|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261027|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261027|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q4/10 · 🔁 Ripasso — RM mammaria: tempistica e BPE*\n\nDonna di 41 anni ad alto rischio: RM mammaria di screening eseguita al 24° giorno del ciclo\\. Enhancement parenchimale di fondo \\(BPE\\) marcato e bilaterale, con numerosi foci simmetrici senza lesioni dominanti\\. Qual è la condotta più ragionevole?\n\nA\\) Considerare il BPE di origine ormonale e, se il quadro limita la lettura, ripetere l'esame nella seconda settimana del ciclo \\(circa giorni 7–14\\)\nB\\) Concludere con BI\\-RADS 1, perché il BPE è sempre fisiologico\nC\\) Passare alla mammografia con tomosintesi e non ripetere più la RM\nD\\) Biopsia RM\\-guidata del focus più grande\n\n||Risposta corretta: A — Il BPE è ormono\\-dipendente: massimo in fase luteale e durante la mestruazione, minimo nella seconda settimana del ciclo\\. Un BPE marcato può nascondere lesioni o creare falsi positivi\\. Foci multipli, bilaterali e simmetrici senza lesione dominante sono tipicamente benigni; se il BPE impedisce una lettura affidabile, si ripete l'esame nella finestra giusta del ciclo\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261105%3A3)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261105|3|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261105|3|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261105|3|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261105|3|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261105|3|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261105|3|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q5/10 · 🔁 Ripasso — Atresia bronchiale: broncocele acquisito*\n\nDonna di 29 anni, non fumatrice, tosse e polmoniti ricorrenti nel lobo medio\\. TC con contrasto: broncocele ramificato con iperlucenza distale; all'origine del bronco segmentale un nodulo endoluminale di 12 mm con enhancement intenso e omogeneo e una piccola calcificazione\\. Diagnosi più probabile?\n\nA\\) Aspergillosi broncopolmonare allergica\nB\\) Tumore carcinoide endobronchiale che ostruisce il bronco\nC\\) Corpo estraneo inalato senza reazione infiammatoria\nD\\) Atresia bronchiale congenita\n\n||Risposta corretta: B — Un broncocele con una lesione endoluminale captante alla sua origine è un'ostruzione acquisita, non un'atresia\\. Nel giovane non fumatore un nodulo endobronchiale ipervascolare, a volte con calcificazioni, è tipico del carcinoide\\. Nell'atresia il bronco termina a fondo cieco senza lesione captante, e il riscontro è di solito incidentale\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261106|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261106|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261106|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261106|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261106|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261106|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q6/10 · 🔁 Ripasso — Atresia bronchiale: meccanismo dell'iperlucenza*\n\nAtresia bronchiale segmentale nota: cosa ci si aspetta di vedere nel segmento iperlucente in una TC acquisita in espirio?\n\nA\\) Il segmento si svuota normalmente e diventa più denso del parenchima vicino\nB\\) Il segmento collassa del tutto in atelettasi\nC\\) Il segmento resta iperlucente e di volume quasi invariato \\(air trapping\\), mentre il parenchima circostante aumenta di densità\nD\\) Il broncocele si svuota e scompare\n\n||Risposta corretta: C — Il segmento si ventila solo per via collaterale \\(pori di Kohn, canali di Lambert e di Martin\\): in inspirazione l'aria entra, in espirazione le vie collaterali si chiudono e l'aria resta intrappolata\\. In espirio il contrasto di densità con il polmone normale aumenta\\. Il broncocele resta perché il muco non può drenare attraverso un bronco atresico\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261106%3A0)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261106|0|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261106|0|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261106|0|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261106|0|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261106|0|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261106|0|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q7/10 · 🆕 Nuova*\n\nUn mese dopo termoablazione con radiofrequenza di un HCC di 2,5 cm: zona di ablazione non captante, con un orletto sottile, liscio e uniforme di iperenhancement arterioso tutto attorno, senza washout e senza componenti nodulari\\. Categoria LI\\-RADS TRA v2024?\n\nA\\) LR\\-TR Equivocal, perché la fase arteriosa non è interpretabile\nB\\) LR\\-TR Viable, per l'iperenhancement in fase arteriosa\nC\\) LR\\-TR Nonevaluable: serve sempre una TC\nD\\) LR\\-TR Nonviable: l'orletto regolare è il pattern atteso dopo il trattamento \\(iperemia reattiva\\)\n\n||Risposta corretta: D — Dopo ablazione è atteso un orletto perilesionale sottile, liscio e concentrico, da iperemia e tessuto di granulazione, che si attenua nei mesi successivi\\. Il segno di vitalità è il tessuto nodulare, massiforme o spesso e irregolare con APHE, washout o enhancement simile al pre\\-trattamento\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261228%3A0)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261228|0|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261228|0|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261228|0|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261228|0|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261228|0|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261228|0|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q8/10 · 🆕 Nuova*\n\nControllo dopo chemioembolizzazione convenzionale con lipiodol: alla TC la lesione è piena di lipiodol iperdenso e il margine non si giudica\\. Quale esame e quale accorgimento conviene usare?\n\nA\\) RM con contrasto valutata sulle immagini di sottrazione: il lipiodol non disturba la RM, e la sottrazione separa l'enhancement vero dall'iperintensità T1 spontanea della necrosi\nB\\) Ripetere la TC con dose doppia di contrasto iodato\nC\\) Ecografia B\\-mode senza mezzo di contrasto\nD\\) RM con sola fase epatobiliare, che è il criterio principale di vitalità\n\n||Risposta corretta: A — Il lipiodol iperdenso maschera l'enhancement alla TC, mentre in RM non dà artefatti rilevanti\\. La necrosi coagulativa ed emorragica è spesso iperintensa in T1 già prima del contrasto: senza sottrazione sembra captare\\. La fase epatobiliare e la DWI possono aiutare, ma non sono criteri dell'algoritmo TRA\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261228%3A1)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261228|1|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261228|1|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261228|1|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261228|1|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261228|1|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261228|1|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q9/10 · 🆕 Nuova*\n\nTre mesi dopo radioterapia stereotassica \\(SBRT\\) per un HCC di 3 cm: persiste un iperenhancement arterioso massiforme, un po' ridotto per dimensioni rispetto al controllo precedente, senza aree nuove\\. Categoria secondo l'algoritmo LI\\-RADS v2024 per i trattamenti radianti?\n\nA\\) LR\\-TR Nonviable: dopo SBRT l'enhancement non conta mai\nB\\) LR\\-TR Nonprogressing: dopo radiazioni l'APHE può persistere per mesi pur con risposta; si prosegue il follow\\-up\nC\\) LR\\-TR Viable: ogni APHE massiforme indica tumore residuo\nD\\) LR\\-5: il nodulo va ricategorizzato con l'algoritmo diagnostico\n\n||Risposta corretta: B — Dopo SBRT o radioembolizzazione la risposta è lenta: l'APHE e talvolta il washout possono persistere per molti mesi anche quando il tumore risponde\\. Per questo la v2024 ha un algoritmo separato per i trattamenti radianti con la categoria Nonprogressing, per l'enhancement massiforme stabile o in riduzione\\. È proprio questo il caso in cui il vecchio algoritmo dava falsi positivi di vitalità\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261228%3A2)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261228|2|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261228|2|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261228|2|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261228|2|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261228|2|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261228|2|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "*Q10/10 · 🆕 Nuova*\n\nNovità dalla letteratura: nello studio AJR 2026 su 200 pazienti con HCC resecato, che cosa ha mostrato l'algoritmo LI\\-RADS TRA non radiante v2024 applicato al margine chirurgico, rispetto all'algoritmo diagnostico v2018?\n\nA\\) Ha mancato più della metà delle recidive\nB\\) Ha richiesto sempre la biopsia per confermare la recidiva\nC\\) Ha individuato le recidive prima \\(mediana 5,1 contro 12,0 mesi\\), con buon accordo tra lettori \\(κ 0,71\\)\nD\\) Non è applicabile dopo resezione e va usato solo dopo ablazione\n\n||Risposta corretta: C — Con la v2024 la categoria Viable al margine è stata assegnata nel 28,0% dei pazienti, contro LR\\-5, LR\\-M o LR\\-TIV al margine nel 26,0% con la v2018\\. Il dato rilevante è la tempistica: mediana di 5,1 mesi contro 12,0\\. L'accordo interlettore è stato sostanziale \\(κ 0,71\\)\\. Il margine di resezione si legge quindi come una zona trattata\\.||\n\n[📝 Registra 0–5](https://docs.google.com/forms/d/e/1FAIpQLSduvlhYIii3GYgZDnZDlca-ThHgcZNL9hz1iCM0ufW3F09vdQ/viewform?usp=pp_url&entry.1580816523=20261228%3A3)",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true,
+        "reply_markup": {
+          "inline_keyboard": [
+            [
+              {
+                "text": "5 ✅",
+                "callback_data": "q|20261228|3|5"
+              },
+              {
+                "text": "4",
+                "callback_data": "q|20261228|3|4"
+              },
+              {
+                "text": "3",
+                "callback_data": "q|20261228|3|3"
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "callback_data": "q|20261228|3|2"
+              },
+              {
+                "text": "1",
+                "callback_data": "q|20261228|3|1"
+              },
+              {
+                "text": "0 ❌",
+                "callback_data": "q|20261228|3|0"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "method": "sendMessage",
+      "params": {
+        "chat_id": "8538175163",
+        "text": "🛠 *Rapporto operativo*\n\n• Callback inbox: 0 \\(file inbox: 0\\)\n• Risposte Form nuove: 0\n• Richieste di archiviazione: 0\n• Carte resettate \\(grace 5 gg\\): 8 — 20260527:0, 20260527:1, 20260527:2, 20260527:3, 20261221:0, 20261221:1, 20261221:2, 20261221:3\n• Pillola 20261228: lirads\\-treatment\\-response\\-v2024 \\(addome, L2, auto\\)\n• Ripasso: sì — 20261027:2, 20261105:2, 20261027:1, 20261105:3, 20261106:1, 20261106:0\n• Novità: Chiu et al\\., AJR Am J Roentgenol 2026;226\\(3\\):e2533787\n• Inbox cancellati: nessuno\n• Paper: nessun PDF nuovo in RadioLearn\\-Papers\n• Warning: nessuna risposta nuova da Form o Telegram dall'ultima pillola",
+        "parse_mode": "MarkdownV2",
+        "disable_web_page_preview": true
+      }
+    }
+  ]
+}

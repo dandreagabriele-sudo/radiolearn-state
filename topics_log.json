@@ -1265,5 +1265,12 @@
     "domain": "altro",
     "level": 3,
     "source": "auto"
+  },
+  {
+    "date": "2026-12-28",
+    "tag": "lirads-treatment-response-v2024",
+    "domain": "addome",
+    "level": 2,
+    "source": "auto"
   }
 ]
